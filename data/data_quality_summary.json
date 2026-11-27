@@ -1,0 +1,19 @@
+{
+ "rows_raw": 255633,
+ "rows_use": 253605,
+ "duplicates": 2028,
+ "brand_variants": 7391,
+ "spikes": 146,
+ "neg_price": 151,
+ "missing_price": 1025,
+ "missing_cogs": 3023,
+ "bridge": {
+  "revenue_raw": 14711816819.39,
+  "duplicates_removed_from_use": -116926054.24,
+  "spike_replaced": -124127227.75,
+  "price_replaced": 71255244.15,
+  "rounding_other": -5.420588422566652e-10,
+  "revenue_clean": 14542018781.55,
+  "check_diff": 0.0
+ }
+}

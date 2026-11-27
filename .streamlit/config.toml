@@ -1,0 +1,18 @@
+# ธีม A (เหมือนเว็บรถเมล์) เปลี่ยนสีหลักของปุ่ม/ตัวเลือกที่นี่
+[theme]
+base = "light"
+primaryColor = "#1E4D9B"
+backgroundColor = "#F4F6F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1B2430"
+
+[server]
+headless = true
+runOnSave = false
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

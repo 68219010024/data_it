@@ -1,0 +1,9 @@
+streamlit>=1.46,<2
+plotly>=5.24
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+xlsxwriter>=3.1
+openpyxl>=3.1
+pytest>=8

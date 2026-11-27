@@ -1,0 +1,4955 @@
+{
+ "asof": "2026-11-27",
+ "companies": [
+  {
+   "id": "banana",
+   "name": "Banana IT (COM7)",
+   "short": "Banana IT",
+   "color": "#E8B100",
+   "kind": "บริษัทจดทะเบียน (ตลท.)",
+   "year": "ปี 2568",
+   "revenue_mb": 87255,
+   "growth_pct": 10.4,
+   "net_profit_mb": 4064,
+   "gross_profit_mb": 11816,
+   "branches": 1323,
+   "branches_note": "จุดขายทั้งเครือ COM7 (รวม Studio7 และร้านมือถือ) ไตรมาส 1/2569 ตั้งเป้า 1,400",
+   "scope": "รายได้รวมทุกธุรกิจของ COM7 (ค้าปลีกไอที มือถือ Apple สินเชื่อ ประกัน) ไม่ใช่เฉพาะร้านไอที",
+   "model": "ค้าปลีก + สินเชื่อผ่อน (UFUND) + ประกัน + พลังงาน/แท็กซี่ EV",
+   "src": [
+    "https://www.infoquest.co.th/?p=572022",
+    "https://lssmedia.setlink.set.or.th/2026/3M/COM7-3M69-ListedCompanySnapshot-EN.html"
+   ]
+  },
+  {
+   "id": "advice",
+   "name": "Advice",
+   "short": "Advice",
+   "color": "#C8102E",
+   "kind": "บริษัทจดทะเบียน (ตลท.)",
+   "year": "ปี 2568",
+   "revenue_mb": 16580.35,
+   "growth_pct": 16.69,
+   "net_profit_mb": 267.06,
+   "gross_profit_mb": 1702.8,
+   "branches": 125,
+   "branches_note": "สาขาของบริษัท 125 + แฟรนไชส์ 239 (ส่วนใหญ่ต่างจังหวัด) · รายได้ ค้าปลีก 70.9% ค้าส่ง 28.2%",
+   "scope": "รวมค้าส่ง 28% จึงรายได้ต่อสาขาสูงกว่าร้านค้าปลีกล้วน",
+   "model": "ค้าปลีก 71% + ค้าส่ง 28% + แฟรนไชส์ 239 สาขา + มุมมือถือ (Android 100 · Apple 67)",
+   "gm_pct": 10.27,
+   "gm_note": "อัตรากำไรขั้นต้น 9 เดือนแรกปี 2568",
+   "src": [
+    "https://www.infoquest.co.th/?p=572013",
+    "https://lssmedia.setlink.set.or.th/2025/9M/ADVICE-9M68-ListedCompanySnapshot-EN.html"
+   ],
+   "gp_note": "คำนวณจากอัตรา 9 เดือน x รายได้ทั้งปี"
+  },
+  {
+   "id": "itcity",
+   "name": "IT City",
+   "short": "IT City",
+   "color": "#0E8F9A",
+   "kind": "บริษัทจดทะเบียน (ตลท.)",
+   "year": "12 เดือนถึง ธ.ค. 2568",
+   "revenue_mb": 9855,
+   "growth_pct": 9.1,
+   "net_profit_mb": 172,
+   "gross_profit_mb": 1015.1,
+   "branches": 330,
+   "branches_note": "ตัวเลข ม.ค. 2568 (บริษัทแจ้ง 330 แห่งทั่วประเทศ)",
+   "scope": "ร้านไอทีล้วน มี Apple ผ่านบริษัทในเครือ SPVI",
+   "model": "ค้าปลีกไอที + ออนไลน์ + Apple (iStudio ฯลฯ)",
+   "src": [
+    "https://simplywall.st/stocks/th/retail/set-it/it-city-shares/future",
+    "https://www.brandbuffet.in.th/tag/%e0%b9%84%e0%b8%ad%e0%b8%97%e0%b8%b5%e0%b8%8b%e0%b8%b4%e0%b8%95%e0%b8%b5%e0%b9%89/"
+   ],
+   "gp_simulated": true,
+   "gm_note": "จำลอง: ใช้กำไรขั้นต้น 10.3% ระดับเดียวกับ Advice"
+  },
+  {
+   "id": "jmart",
+   "name": "Jaymart (JMART)",
+   "short": "Jaymart",
+   "color": "#7A3FB5",
+   "kind": "บริษัทจดทะเบียน (ตลท.)",
+   "year": "ปี 2568",
+   "revenue_mb": 15402.6,
+   "growth_pct": 9.0,
+   "net_profit_mb": -161.8,
+   "gross_profit_mb": 4457.4,
+   "branches": 300,
+   "branches_note": "สาขา Jaymart Mobile ราว 300 แห่ง (มี.ค. 2569) ตั้งเป้า 400 สาขาสิ้นปี 2569 ด้วยร้านตู้คอนเทนเนอร์หน้าร้านสะดวกซื้อและห้างเล็กต่างจังหวัด",
+   "scope": "รายได้รวมกลุ่ม JMART เน้นมือถือและสินเชื่อ ผลขาดทุนมาจากรายการบัญชีที่ไม่ใช่เงินสด (ปรับมูลค่าอสังหาฯ เงินลงทุน ตั้งสำรองธุรกิจบริหารหนี้) ไม่ใช่ร้านคอมพิวเตอร์ จึงเทียบได้เฉพาะฝั่งมือถือและอุปกรณ์เสริม",
+   "model": "มือถือ/แก็ดเจ็ต (Jaymart Mobile) + สินเชื่อมือถือ + บริหารหนี้ · เป้าปี 2569 รายได้ Jaymart Mobile 15,000 ล้านบาท (+50%) ในนั้นราว 5,000 ล้านบาทขายผ่านสินเชื่อ",
+   "src": [
+    "https://www.mitihoon.com/?p=616765",
+    "https://www.prachachat.net/tech/news-1983234"
+   ]
+  },
+  {
+   "id": "jib",
+   "name": "JIB",
+   "short": "JIB",
+   "color": "#1E4D9B",
+   "kind": "บริษัทเอกชน (ไม่เปิดเผยงบ) · ตัวเลขการเงินเป็นประมาณการจำลอง",
+   "year": "ประมาณการ",
+   "revenue_mb": 11413.0,
+   "growth_pct": 9.8,
+   "net_profit_mb": 191.5,
+   "gross_profit_mb": 1175.5,
+   "branches": 139,
+   "branches_note": "จำนวนที่เว็บ JIB แจ้งในหน้าสาขา · เปิดครบ 77 จังหวัดเมื่อ มี.ค. 2569",
+   "scope": "ไม่มีงบการเงินสาธารณะ จึงจำลองประมาณการจากค่ามัธยฐานของร้านอื่น (ดู sim_note) ห้ามอ้างเป็นตัวเลขจริงของ JIB",
+   "model": "ค้าปลีกไอที + แบรนด์คอมเซ็ตของตัวเอง (JIB Maru / Zarukon) + JIB Mobile",
+   "src": [
+    "https://www.jib.co.th/web/branch/",
+    "https://www.jib.co.th/web/newsandpromotion/news_detail/8135/GRAND-OPENING--%E0%B9%80%E0%B8%88%E0%B9%84%E0%B8%AD%E0%B8%9A%E0%B8%B5-%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2%E0%B8%95%E0%B8%B2%E0%B8%81"
+   ],
+   "simulated": true,
+   "est_range_mb": [
+    8560,
+    14266
+   ],
+   "sim_note": "จำลอง: รายได้ = 139 สาขา x รายได้ต่อสาขามัธยฐานของร้านอื่น 58.6 ล้านบาท x 1.4 ; กำไรสุทธิ 1.7% และโต 9.8% = ค่ามัธยฐานของร้านที่เปิดงบ ; ช่วงที่เป็นไปได้ +-25%"
+  }
+ ],
+ "marketing": {
+  "ด้าน": [
+   "สินค้า",
+   "ราคา/โปรโมชั่น",
+   "ช่องทาง/ทำเล",
+   "ผ่อนชำระ/การเงิน",
+   "บริการและออนไลน์",
+   "กิจกรรม/แผนขยาย"
+  ],
+  "JIB": [
+   "ครบทุกหมวดไอที + คอมเซ็ตแบรนด์ตัวเอง (JIB Maru, Zarukon) + แยกร้านมือถือ JIB Mobile",
+   "เปิดสาขาใหม่ลดสูงสุด 50-60% · วันเปิดสาขาที่ 77 ขายของราคา 77 บาท 1 วัน",
+   "ครบ 77 จังหวัด 139 สาขา ทั้งในห้าง (Central, Robinson, Big C) และตึกคอม",
+   "ผ่อน 0% นานสูงสุด 36 เดือน (หน้าร้าน) และ 48 เดือนในงาน Commart · ร่วมบัตรเครดิต/บัตรกดเงินสด",
+   "ขายออนไลน์ + บริการติดตั้งนอกสถานที่ (onsite service)",
+   "ร่วมงาน Commart · ASUS Brand Day x JIB · ตั้งเป้า JIB Mobile 80-100 สาขาใน 3 ปี"
+  ],
+  "Banana IT (COM7)": [
+   "สินค้ากว่า 10,000 รายการ 500+ แบรนด์ ไอที แก็ดเจ็ต ไลฟ์สไตล์ + Studio7 สำหรับ Apple",
+   "ไม่พบข้อมูลโปรโมชั่นที่ยืนยันได้ในแหล่งที่ใช้",
+   "มากกว่า 1,300 จุดขาย (รวม Studio7/มือถือ) ปิดสาขาที่ขายต่ำกว่า 1 ล้านบาท/เดือนแล้วเน้นร้านเรือธง",
+   "สินเชื่อผ่อนของตัวเอง UFUND สำหรับคนไม่มีบัตรเครดิต + ประกัน",
+   "ส่งฟรีทั่วไทย ส่งเร็ว 3 ชั่วโมง (กทม.) รับของที่สาขา 300+ แห่ง เก็บเงินปลายทาง",
+   "ตั้งเป้ารายได้ปี 2569 โต 10% · ขยายร้านเดี่ยว Studio7 อย่างน้อย 30 สาขา/ปี"
+  ],
+  "IT City": [
+   "สินค้ากว่า 10,000 รายการภายใต้หลังคาเดียว คอมพิวเตอร์ มือถือ หมึก อุปกรณ์สำนักงาน",
+   "จุดขาย \"Everyday Exhibition, Everyday Promotion\" (จัดโปรทุกวัน)",
+   "330 แห่งทั่วประเทศ หน้าร้านเป็นช่องทางรายได้หลัก",
+   "ไม่พบข้อมูลที่ยืนยันได้ในแหล่งที่ใช้",
+   "ซื้อหน้าร้านแบบ Cash & Carry หรือสั่งออนไลน์พร้อมจัดส่ง",
+   "ร่วมงาน Commart · 9 เดือนแรกปี 2567 รายได้ +10.6% กำไร +14.4%"
+  ],
+  "Advice": [
+   "ขายปลีกไอที คอมประกอบ (DIY) โน้ตบุ๊ก เดสก์ท็อป + มุมมือถือ Android 100 / Apple 67 สาขา",
+   "ไม่พบข้อมูลโปรโมชั่นที่ยืนยันได้ในแหล่งที่ใช้",
+   "125 สาขาเอง + 239 แฟรนไชส์ ส่วนใหญ่ต่างจังหวัด",
+   "ไม่พบข้อมูลที่ยืนยันได้ในแหล่งที่ใช้",
+   "ขายส่ง/ตัวแทน (dealer) 28% ของรายได้ + ออนไลน์",
+   "ตั้งเป้ารายได้ปี 2569 โต 20-25% ขยาย iStore (Apple) ดึงลูกค้าพรีเมียม"
+  ],
+  "Jaymart (JMART)": [
+   "มือถือและแก็ดเจ็ต ปรับร้านเป็น Smart Gadget Destination (ไม่ใช่ร้านคอมพิวเตอร์)",
+   "ไม่พบข้อมูลโปรโมชั่นที่ยืนยันได้ในแหล่งที่ใช้",
+   "ราว 300 สาขา ตั้งเป้า 400 สาขา เพิ่มร้านตู้คอนเทนเนอร์หน้าร้านสะดวกซื้อและห้างเล็กต่างจังหวัด",
+   "สินเชื่อมือถือออนไลน์ ตั้งเป้ายอดขายผ่านสินเชื่อราว 5,000 ล้านบาทในปี 2569 (+60%)",
+   "ผ่อนมือถือออนไลน์ครบวงจรและช่องทางสาขา",
+   "ตั้งเป้ารายได้ Jaymart Mobile ปี 2569 ราว 15,000 ล้านบาท (+50%) และปรับแบรนด์เจาะ Gen Z"
+  ]
+ },
+ "events": [
+  {
+   "name": "Commart GameForce 2026",
+   "date": "5-8 มี.ค. 2569",
+   "place": "ไบเทค บางนา",
+   "who": "JIB, Banana, IT City, Studio7, Speed Computer, ASUS ฯลฯ",
+   "src": "https://en.thairath.co.th/lifestyle/life/2915839"
+  },
+  {
+   "name": "JIB x Commart (ผ่อน 48 เดือน)",
+   "date": "2-5 ก.ค. 2569",
+   "place": "ไบเทค บางนา EH98-99",
+   "who": "JIB",
+   "src": "https://www.jib.co.th/web/reading/reading_page/7/8278"
+  }
+ ],
+ "limits": [
+  "ช่องที่ไม่มีข้อมูลจริง (การตลาด แบรนด์ที่วางขาย สาขารายจังหวัดของ 4 ร้าน ราคารายรุ่น กำไรขั้นต้น IT City) เติมด้วยข้อมูลจำลอง ติดป้าย จำลอง ทุกจุด",
+  "รายได้/กำไรของคู่แข่งเป็นค่าจริงจากแหล่งสาธารณะ ส่วนสาขาตัวอย่าง 35 แห่ง (ร้านละ 7) เป็นข้อมูลจำลอง จึงเทียบ \"รูปแบบ\" ไม่ใช่ตัดสินว่าใครดีกว่า",
+  "ปีของตัวเลขไม่ตรงกัน (ปี 2568 / 12 เดือนถึง ธ.ค. 2568 / ต้นปี 2568) แสดงปีไว้ข้างตัวเลข",
+  "รายได้ต่อสาขาของ Banana (รวมมือถือ สินเชื่อ) และ Advice (รวมค้าส่ง แฟรนไชส์) สูงกว่าร้านไอทีล้วน จึงไม่ใช้ตัดสินประสิทธิภาพสาขา",
+  "JIB ไม่เปิดเผยงบ · รายชื่อสาขารายจังหวัดมีเฉพาะ JIB (Banana, IT City, Advice แจ้งเฉพาะจำนวนรวม)",
+  "ไม่นับ JIB Mobile ออนไลน์ และสำนักงานใหญ่ ในจำนวนสาขา · พิกัดจังหวัดเป็นจุดกึ่งกลางโดยประมาณ",
+  "ไม่ได้ค้นร้านอื่นเช่น Speed Computer ที่ร่วมงาน Commart",
+  "แบรนด์ที่แต่ละร้านวาง/ดัน: ยืนยันจากเว็บร้าน ข่าว และรายชื่อตัวแทนของ ASUS เท่านั้น ช่อง ไม่พบข้อมูล = ไม่รู้ ไม่ได้แปลว่าไม่มีขาย",
+  "ลำดับแบรนด์ขายดี/ไม่ดีของแต่ละร้านเป็นข้อมูลจำลองตามสมมติฐานของทีม (ไม่มีร้านใดเปิดเผยยอดขายรายแบรนด์)"
+ ],
+ "jib_branches": [
+  {
+   "province_en": "Pathum Thani",
+   "province": "ปทุมธานี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซียร์ เจไอบี"
+  },
+  {
+   "province_en": "Pathum Thani",
+   "province": "ปทุมธานี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซียร์ ไฮ-เอน"
+  },
+  {
+   "province_en": "Pathum Thani",
+   "province": "ปทุมธานี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซียร์ กิ๊ฟซี่"
+  },
+  {
+   "province_en": "Pathum Thani",
+   "province": "ปทุมธานี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซียร์ เมกก้าช็อป"
+  },
+  {
+   "province_en": "Sakon Nakhon",
+   "province": "สกลนคร",
+   "region": "ภาคอีสาน",
+   "branch": "สกลนคร (CB)"
+  },
+  {
+   "province_en": "Nakhon Phanom",
+   "province": "นครพนม",
+   "region": "ภาคอีสาน",
+   "branch": "นครพนม (CB)"
+  },
+  {
+   "province_en": "Si Sa Ket",
+   "province": "ศรีสะเกษ",
+   "region": "ภาคอีสาน",
+   "branch": "ศรีสะเกษ (CB)"
+  },
+  {
+   "province_en": "Surin",
+   "province": "สุรินทร์",
+   "region": "ภาคอีสาน",
+   "branch": "สุรินทร์ (CB)"
+  },
+  {
+   "province_en": "Buri Ram",
+   "province": "บุรีรัมย์",
+   "region": "ภาคอีสาน",
+   "branch": "บุรีรัมย์ (โรบินสัน)"
+  },
+  {
+   "province_en": "Udon Thani",
+   "province": "อุดรธานี",
+   "region": "ภาคอีสาน",
+   "branch": "เซ็นทรัล อุดรธานี 2"
+  },
+  {
+   "province_en": "Maha Sarakham",
+   "province": "มหาสารคาม",
+   "region": "ภาคอีสาน",
+   "branch": "มหาสารคาม (เสริมไทย คอมเพล็กซ์)"
+  },
+  {
+   "province_en": "Ubon Ratchathani",
+   "province": "อุบลราชธานี",
+   "region": "ภาคอีสาน",
+   "branch": "เซ็นทรัล อุบลราชธานี"
+  },
+  {
+   "province_en": "Roi Et",
+   "province": "ร้อยเอ็ด",
+   "region": "ภาคอีสาน",
+   "branch": "ร้อยเอ็ด (โรบินสัน)"
+  },
+  {
+   "province_en": "Mukdahan",
+   "province": "มุกดาหาร",
+   "region": "ภาคอีสาน",
+   "branch": "มุกดาหาร (CB)"
+  },
+  {
+   "province_en": "Yasothon",
+   "province": "ยโสธร",
+   "region": "ภาคอีสาน",
+   "branch": "ยโสธร (CB)"
+  },
+  {
+   "province_en": "Nakhon Ratchasima",
+   "province": "นครราชสีมา",
+   "region": "ภาคอีสาน",
+   "branch": "เซ็นทรัล โคราช"
+  },
+  {
+   "province_en": "Chaiyaphum",
+   "province": "ชัยภูมิ",
+   "region": "ภาคอีสาน",
+   "branch": "ชัยภูมิ (โรบินสัน)"
+  },
+  {
+   "province_en": "Nakhon Ratchasima",
+   "province": "นครราชสีมา",
+   "region": "ภาคอีสาน",
+   "branch": "เดอะมอลล์ โคราช 2"
+  },
+  {
+   "province_en": "Loei",
+   "province": "เลย",
+   "region": "ภาคอีสาน",
+   "branch": "เลย (CB)"
+  },
+  {
+   "province_en": "Khon Kaen",
+   "province": "ขอนแก่น",
+   "region": "ภาคอีสาน",
+   "branch": "เซ็นทรัล ขอนแก่น 2"
+  },
+  {
+   "province_en": "Amnat Charoen",
+   "province": "อำนาจเจริญ",
+   "region": "ภาคอีสาน",
+   "branch": "อำนาจเจริญ (CB)"
+  },
+  {
+   "province_en": "Kalasin",
+   "province": "กาฬสินธุ์",
+   "region": "ภาคอีสาน",
+   "branch": "กาฬสินธุ์"
+  },
+  {
+   "province_en": "Bueng Kan",
+   "province": "บึงกาฬ",
+   "region": "ภาคอีสาน",
+   "branch": "บึงกาฬ"
+  },
+  {
+   "province_en": "Khon Kaen",
+   "province": "ขอนแก่น",
+   "region": "ภาคอีสาน",
+   "branch": "เซ็นทรัล ขอนแก่น แคมปัส"
+  },
+  {
+   "province_en": "Chonburi",
+   "province": "ชลบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "พัทยา 1 (ตึกคอม)"
+  },
+  {
+   "province_en": "Chonburi",
+   "province": "ชลบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "ศรีราชา 2 (ตึกคอม)"
+  },
+  {
+   "province_en": "Chonburi",
+   "province": "ชลบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "เซ็นทรัล ชลบุรี"
+  },
+  {
+   "province_en": "Chonburi",
+   "province": "ชลบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "ชลบุรี 1 (ตึกคอม)"
+  },
+  {
+   "province_en": "Chonburi",
+   "province": "ชลบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "ชลบุรี (โรบินสัน อมตะนคร)"
+  },
+  {
+   "province_en": "Chonburi",
+   "province": "ชลบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "เทอร์มินอล 21 พัทยา"
+  },
+  {
+   "province_en": "Chonburi",
+   "province": "ชลบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "ฮาร์เบอร์มอลล์ แหลมฉบัง"
+  },
+  {
+   "province_en": "Chonburi",
+   "province": "ชลบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "ชลบุรี (โรบินสัน บ่อวิน)"
+  },
+  {
+   "province_en": "Chonburi",
+   "province": "ชลบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "เซ็นทรัล ศรีราชา"
+  },
+  {
+   "province_en": "Rayong",
+   "province": "ระยอง",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "ระยอง (สตาร์ ระยอง)"
+  },
+  {
+   "province_en": "Rayong",
+   "province": "ระยอง",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "เซ็นทรัล ระยอง"
+  },
+  {
+   "province_en": "Rayong",
+   "province": "ระยอง",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "บ้านฉาง (โรบินสัน ระยอง)"
+  },
+  {
+   "province_en": "Prachinburi",
+   "province": "ปราจีนบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "ปราจีนบุรี"
+  },
+  {
+   "province_en": "Chanthaburi",
+   "province": "จันทบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "จันทบุรี 1 (CB)"
+  },
+  {
+   "province_en": "Sa Kaeo",
+   "province": "สระแก้ว",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "สระแก้ว (CB)"
+  },
+  {
+   "province_en": "Trat",
+   "province": "ตราด",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "ตราด"
+  },
+  {
+   "province_en": "Surat Thani",
+   "province": "สุราษฎร์ธานี",
+   "region": "ภาคใต้",
+   "branch": "เซ็นทรัล สุราษฎร์ธานี"
+  },
+  {
+   "province_en": "Songkhla",
+   "province": "สงขลา",
+   "region": "ภาคใต้",
+   "branch": "เซ็นทรัล หาดใหญ่"
+  },
+  {
+   "province_en": "Surat Thani",
+   "province": "สุราษฎร์ธานี",
+   "region": "ภาคใต้",
+   "branch": "เซ็นทรัล เกาะสมุย"
+  },
+  {
+   "province_en": "Chumphon",
+   "province": "ชุมพร",
+   "region": "ภาคใต้",
+   "branch": "ชุมพร (CB)"
+  },
+  {
+   "province_en": "Nakhon Si Thammarat",
+   "province": "นครศรีธรรมราช",
+   "region": "ภาคใต้",
+   "branch": "เซ็นทรัล นครศรีธรรมราช"
+  },
+  {
+   "province_en": "Phuket",
+   "province": "ภูเก็ต",
+   "region": "ภาคใต้",
+   "branch": "เซ็นทรัล ภูเก็ต"
+  },
+  {
+   "province_en": "Trang",
+   "province": "ตรัง",
+   "region": "ภาคใต้",
+   "branch": "ตรัง (CB)"
+  },
+  {
+   "province_en": "Nakhon Si Thammarat",
+   "province": "นครศรีธรรมราช",
+   "region": "ภาคใต้",
+   "branch": "สหไทย ทุ่งสง"
+  },
+  {
+   "province_en": "Pattani",
+   "province": "ปัตตานี",
+   "region": "ภาคใต้",
+   "branch": "ปัตตานี (CB)"
+  },
+  {
+   "province_en": "Narathiwat",
+   "province": "นราธิวาส",
+   "region": "ภาคใต้",
+   "branch": "นราธิวาส (CB)"
+  },
+  {
+   "province_en": "Phatthalung",
+   "province": "พัทลุง",
+   "region": "ภาคใต้",
+   "branch": "พัทลุง (CB)"
+  },
+  {
+   "province_en": "Yala",
+   "province": "ยะลา",
+   "region": "ภาคใต้",
+   "branch": "ยะลา"
+  },
+  {
+   "province_en": "Phuket",
+   "province": "ภูเก็ต",
+   "region": "ภาคใต้",
+   "branch": "ภูเก็ต-ถลาง (โรบินสัน)"
+  },
+  {
+   "province_en": "Ranong",
+   "province": "ระนอง",
+   "region": "ภาคใต้",
+   "branch": "ระนอง (CB)"
+  },
+  {
+   "province_en": "Phang Nga",
+   "province": "พังงา",
+   "region": "ภาคใต้",
+   "branch": "พังงา (CB)"
+  },
+  {
+   "province_en": "Satun",
+   "province": "สตูล",
+   "region": "ภาคใต้",
+   "branch": "สตูล"
+  },
+  {
+   "province_en": "Krabi",
+   "province": "กระบี่",
+   "region": "ภาคใต้",
+   "branch": "เซ็นทรัล กระบี่"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "พันธุ์ทิพย์ ประตูน้ำ"
+  },
+  {
+   "province_en": "Nonthaburi",
+   "province": "นนทบุรี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "พันธุ์ทิพย์ งามวงศ์วาน"
+  },
+  {
+   "province_en": "Samut Prakan",
+   "province": "สมุทรปราการ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "สมุทรปราการ (อิมพีเรียลสำโรง)"
+  },
+  {
+   "province_en": "Nonthaburi",
+   "province": "นนทบุรี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซ็นทรัล แจ้งวัฒนะ 1"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซ็นทรัล พระราม 3"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซ็นทรัล พระราม 2"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "วงศ์สว่าง (บิ๊กซี)"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซ็นทรัล พระราม 9"
+  },
+  {
+   "province_en": "Samut Prakan",
+   "province": "สมุทรปราการ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เมกาบางนา JIB"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "ซีคอน-บางแค"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซ็นทรัล ปิ่นเกล้า"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "ไอทีสแควร์ หลักสี่"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "ซีคอน-ศรีนครินทร์"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซ็นทรัล บางนา"
+  },
+  {
+   "province_en": "Nakhon Pathom",
+   "province": "นครปฐม",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "เซ็นทรัล ศาลายา"
+  },
+  {
+   "province_en": "Samut Prakan",
+   "province": "สมุทรปราการ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "สมุทรปราการ (โรบินสัน)"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เดอะมอลล์ บางแค"
+  },
+  {
+   "province_en": "Nonthaburi",
+   "province": "นนทบุรี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซ็นทรัล เวสต์เกต JIB Go"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซ็นทรัล EastVille"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "แฟชั่นไอส์แลนด์"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซ็นทรัล ลาดพร้าว"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เดอะมอลล์ บางกะปิ"
+  },
+  {
+   "province_en": "Samut Sakhon",
+   "province": "สมุทรสาคร",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "เซ็นทรัล มหาชัย"
+  },
+  {
+   "province_en": "Nonthaburi",
+   "province": "นนทบุรี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เดอะมอลล์ งามวงศ์วาน"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "โรบินสัน ลาดกระบัง"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "ฟอร์จูนทาวน์ 2"
+  },
+  {
+   "province_en": "Pathum Thani",
+   "province": "ปทุมธานี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "ฟิวเจอร์พาร์ค รังสิต 2"
+  },
+  {
+   "province_en": "Samut Prakan",
+   "province": "สมุทรปราการ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "มาร์เก็ตวิลเลจ สุวรรณภูมิ"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซ็นทรัลเวิลด์ JIB"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "ฟอร์จูนทาวน์ 1"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เทอมินอล 21 พระราม 3"
+  },
+  {
+   "province_en": "Nonthaburi",
+   "province": "นนทบุรี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "โรบินสันไลฟ์สไตล์ ราชพฤกษ์"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "สยามพารากอน"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "ไอคอนสยาม"
+  },
+  {
+   "province_en": "Nonthaburi",
+   "province": "นนทบุรี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซ็นทรัล เวสต์วิลล์"
+  },
+  {
+   "province_en": "Nonthaburi",
+   "province": "นนทบุรี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซ็นทรัล นอร์ทวิลล์"
+  },
+  {
+   "province_en": "Phrae",
+   "province": "แพร่",
+   "region": "ภาคเหนือ",
+   "branch": "แพร่ (CB)"
+  },
+  {
+   "province_en": "Chiang Rai",
+   "province": "เชียงราย",
+   "region": "ภาคเหนือ",
+   "branch": "เซ็นทรัล เชียงราย"
+  },
+  {
+   "province_en": "Chiang Mai",
+   "province": "เชียงใหม่",
+   "region": "ภาคเหนือ",
+   "branch": "เชียงใหม่ 6 (ไอคอนสแควร์)"
+  },
+  {
+   "province_en": "Lampang",
+   "province": "ลำปาง",
+   "region": "ภาคเหนือ",
+   "branch": "เซ็นทรัล ลำปาง"
+  },
+  {
+   "province_en": "Chiang Mai",
+   "province": "เชียงใหม่",
+   "region": "ภาคเหนือ",
+   "branch": "เซ็นทรัล เชียงใหม่ 7 (แอร์พอร์ต)"
+  },
+  {
+   "province_en": "Lamphun",
+   "province": "ลำพูน",
+   "region": "ภาคเหนือ",
+   "branch": "ลำพูน (แจ่มฟ้า)"
+  },
+  {
+   "province_en": "Phetchabun",
+   "province": "เพชรบูรณ์",
+   "region": "ภาคเหนือ",
+   "branch": "เพชรบูรณ์ (CB)"
+  },
+  {
+   "province_en": "Chiang Mai",
+   "province": "เชียงใหม่",
+   "region": "ภาคเหนือ",
+   "branch": "เซ็นทรัลเฟสติวัล เชียงใหม่"
+  },
+  {
+   "province_en": "Kamphaeng Phet",
+   "province": "กำแพงเพชร",
+   "region": "ภาคเหนือ",
+   "branch": "กำแพงเพชร (CB)"
+  },
+  {
+   "province_en": "Phayao",
+   "province": "พะเยา",
+   "region": "ภาคเหนือ",
+   "branch": "พะเยา (CB)"
+  },
+  {
+   "province_en": "Phichit",
+   "province": "พิจิตร",
+   "region": "ภาคเหนือ",
+   "branch": "พิจิตร (CB)"
+  },
+  {
+   "province_en": "Sukhothai",
+   "province": "สุโขทัย",
+   "region": "ภาคเหนือ",
+   "branch": "สุโขทัย (CB)"
+  },
+  {
+   "province_en": "Mae Hong Son",
+   "province": "แม่ฮ่องสอน",
+   "region": "ภาคเหนือ",
+   "branch": "แม่ฮ่องสอน (CB)"
+  },
+  {
+   "province_en": "Uttaradit",
+   "province": "อุตรดิตถ์",
+   "region": "ภาคเหนือ",
+   "branch": "อุตรดิตถ์ (CB)"
+  },
+  {
+   "province_en": "Nan",
+   "province": "น่าน",
+   "region": "ภาคเหนือ",
+   "branch": "น่าน (CB)"
+  },
+  {
+   "province_en": "Sing Buri",
+   "province": "สิงห์บุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "สิงห์บุรี (ไชยแสง)"
+  },
+  {
+   "province_en": "Phra Nakhon Si Ayutthaya",
+   "province": "อยุธยา",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "อยุธยา (CB)"
+  },
+  {
+   "province_en": "Suphan Buri",
+   "province": "สุพรรณบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "สุพรรณบุรี (โรบินสัน)"
+  },
+  {
+   "province_en": "Lop Buri",
+   "province": "ลพบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "ลพบุรี (CB)"
+  },
+  {
+   "province_en": "Saraburi",
+   "province": "สระบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "สระบุรี (โรบินสัน)"
+  },
+  {
+   "province_en": "Chachoengsao",
+   "province": "ฉะเชิงเทรา",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "ฉะเชิงเทรา 2 (โรบินสัน)"
+  },
+  {
+   "province_en": "Phitsanulok",
+   "province": "พิษณุโลก",
+   "region": "ภาคเหนือ",
+   "branch": "เซ็นทรัล พิษณุโลก 3"
+  },
+  {
+   "province_en": "Phra Nakhon Si Ayutthaya",
+   "province": "อยุธยา",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "อยุธยา ซิตี้พาร์ค"
+  },
+  {
+   "province_en": "Phra Nakhon Si Ayutthaya",
+   "province": "อยุธยา",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "เซ็นทรัล อยุธยา"
+  },
+  {
+   "province_en": "Ang Thong",
+   "province": "อ่างทอง",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "อ่างทอง (CB)"
+  },
+  {
+   "province_en": "Chai Nat",
+   "province": "ชัยนาท",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "ชัยนาท (CB)"
+  },
+  {
+   "province_en": "Uthai Thani",
+   "province": "อุทัยธานี",
+   "region": "ภาคเหนือ",
+   "branch": "อุทัยธานี (CB)"
+  },
+  {
+   "province_en": "Samut Songkhram",
+   "province": "สมุทรสงคราม",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "สมุทรสงคราม (CB)"
+  },
+  {
+   "province_en": "Nakhon Nayok",
+   "province": "นครนายก",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "นครนายก (CB)"
+  },
+  {
+   "province_en": "Nakhon Sawan",
+   "province": "นครสวรรค์",
+   "region": "ภาคเหนือ",
+   "branch": "เซ็นทรัล นครสวรรค์"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "ฟอร์จูนทาวน์ 3"
+  },
+  {
+   "province_en": "Pathum Thani",
+   "province": "ปทุมธานี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "มาร์เก็ตวิลเลจ รังสิต"
+  },
+  {
+   "province_en": "Nong Khai",
+   "province": "หนองคาย",
+   "region": "ภาคอีสาน",
+   "branch": "หนองคาย (CB)"
+  },
+  {
+   "province_en": "Nakhon Pathom",
+   "province": "นครปฐม",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "เซ็นทรัล นครปฐม"
+  },
+  {
+   "province_en": "Bangkok",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "branch": "เซ็นทรัล พาร์ค"
+  },
+  {
+   "province_en": "Nong Bua Lamphu",
+   "province": "หนองบัวลำภู",
+   "region": "ภาคอีสาน",
+   "branch": "หนองบัวลำภู"
+  },
+  {
+   "province_en": "Ratchaburi",
+   "province": "ราชบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "ราชบุรี (ไอทีซันนี่)"
+  },
+  {
+   "province_en": "Phetchaburi",
+   "province": "เพชรบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "เพชรบุรี (CB)"
+  },
+  {
+   "province_en": "Ratchaburi",
+   "province": "ราชบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "ราชบุรี (CB)"
+  },
+  {
+   "province_en": "Prachuap Khiri Khan",
+   "province": "ประจวบคีรีขันธ์",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "ประจวบ-หัวหิน (มาร์เก็ตวิลเลจ)"
+  },
+  {
+   "province_en": "Kanchanaburi",
+   "province": "กาญจนบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "branch": "กาญจนบุรี (โรบินสัน)"
+  },
+  {
+   "province_en": "Tak",
+   "province": "ตาก",
+   "region": "ภาคเหนือ",
+   "branch": "ตาก"
+  }
+ ],
+ "jib_total_stated": 139,
+ "brands": [
+  "Apple",
+  "ASUS",
+  "Acer",
+  "Lenovo",
+  "HP",
+  "Dell",
+  "MSI",
+  "Gigabyte",
+  "Samsung",
+  "Logitech",
+  "Kingston",
+  "Epson"
+ ],
+ "presence": [
+  {
+   "store": "JIB",
+   "brand": "Apple",
+   "status": "วางขาย",
+   "note": "เมนู Apple Products (Mac iPad iPhone)",
+   "src": "https://www.jib.co.th/web/product/product_category"
+  },
+  {
+   "store": "JIB",
+   "brand": "ASUS",
+   "status": "ดัน",
+   "note": "จัดงาน ASUS Brand Day x JIB",
+   "src": "https://www.jib.co.th/web/newsandpromotion/news_detail/8315"
+  },
+  {
+   "store": "JIB",
+   "brand": "Acer",
+   "status": "ดัน",
+   "note": "โปรจอ Acer Nitro 27 นิ้ว ลด 2,050 บาท",
+   "src": "https://www.jib.co.th/web/newsandpromotion/news_detail/8315"
+  },
+  {
+   "store": "JIB",
+   "brand": "Lenovo",
+   "status": "วางขาย",
+   "note": "เมนูโน้ตบุ๊ก/เดสก์ท็อป/จอ",
+   "src": "https://www.jib.co.th/web/product/product_category"
+  },
+  {
+   "store": "JIB",
+   "brand": "HP",
+   "status": "ดัน",
+   "note": "โปรโน้ตบุ๊ก HP OmniBook ลด 4,000 บาท",
+   "src": "https://www.jib.co.th/web/newsandpromotion/news_detail/8315"
+  },
+  {
+   "store": "JIB",
+   "brand": "Dell",
+   "status": "วางขาย",
+   "note": "เมนูโน้ตบุ๊ก/เดสก์ท็อป/จอ",
+   "src": "https://www.jib.co.th/web/product/product_category"
+  },
+  {
+   "store": "JIB",
+   "brand": "MSI",
+   "status": "วางขาย",
+   "note": "เมนูโน้ตบุ๊กเกมมิ่ง/จอ",
+   "src": "https://www.jib.co.th/web/product/product_category"
+  },
+  {
+   "store": "JIB",
+   "brand": "Gigabyte",
+   "status": "วางขาย",
+   "note": "เมนูโน้ตบุ๊กเกมมิ่ง/เดสก์ท็อป/จอ",
+   "src": "https://www.jib.co.th/web/product/product_category"
+  },
+  {
+   "store": "JIB",
+   "brand": "Samsung",
+   "status": "วางขาย",
+   "note": "เมนูจอคอมพิวเตอร์",
+   "src": "https://www.jib.co.th/web/branch/"
+  },
+  {
+   "store": "JIB",
+   "brand": "Logitech",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "JIB",
+   "brand": "Kingston",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "JIB",
+   "brand": "Epson",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Apple",
+   "status": "ดัน",
+   "note": "ร้าน Studio7 สำหรับ Apple และตั้งเป้าขยาย 30 สาขา/ปี",
+   "src": "https://www.magzter.com/ja/stories/newspaper/Bangkok-Post/COM7-TARGETS-UPCOUNTRY-EXPANSION"
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "ASUS",
+   "status": "วางขาย",
+   "note": "หน้า Shop by Brand ของ BNN",
+   "src": "https://www.bnn.in.th/th/p/shop-by-brand-1"
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Acer",
+   "status": "วางขาย",
+   "note": "หน้า Shop by Brand ของ BNN",
+   "src": "https://www.bnn.in.th/th/p/shop-by-brand-1"
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Lenovo",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "HP",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Dell",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "MSI",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Gigabyte",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Samsung",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Logitech",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Kingston",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Epson",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "IT City",
+   "brand": "Apple",
+   "status": "วางขาย",
+   "note": "ขาย Apple ผ่านบริษัทในเครือ SPVI (iStudio ฯลฯ)",
+   "src": "https://www.zawya.com/company/4295893409/it-city"
+  },
+  {
+   "store": "IT City",
+   "brand": "ASUS",
+   "status": "วางขาย",
+   "note": "อยู่ในรายชื่อตัวแทนจำหน่ายของ ASUS",
+   "src": "https://www.asus.com/th/About_ASUS/asus-dealer"
+  },
+  {
+   "store": "IT City",
+   "brand": "Acer",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "IT City",
+   "brand": "Lenovo",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "IT City",
+   "brand": "HP",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "IT City",
+   "brand": "Dell",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "IT City",
+   "brand": "MSI",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "IT City",
+   "brand": "Gigabyte",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "IT City",
+   "brand": "Samsung",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "IT City",
+   "brand": "Logitech",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "IT City",
+   "brand": "Kingston",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "IT City",
+   "brand": "Epson",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Advice",
+   "brand": "Apple",
+   "status": "ดัน",
+   "note": "ตัวแทน Apple อย่างเป็นทางการ และขยาย Advice iStore",
+   "src": "https://www.advice.co.th/article/news-review/4926"
+  },
+  {
+   "store": "Advice",
+   "brand": "ASUS",
+   "status": "วางขาย",
+   "note": "อยู่ในรายชื่อตัวแทนจำหน่ายของ ASUS",
+   "src": "https://www.asus.com/th/About_ASUS/asus-dealer"
+  },
+  {
+   "store": "Advice",
+   "brand": "Acer",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Advice",
+   "brand": "Lenovo",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Advice",
+   "brand": "HP",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Advice",
+   "brand": "Dell",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Advice",
+   "brand": "MSI",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Advice",
+   "brand": "Gigabyte",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Advice",
+   "brand": "Samsung",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Advice",
+   "brand": "Logitech",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Advice",
+   "brand": "Kingston",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Advice",
+   "brand": "Epson",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Apple",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "ASUS",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Acer",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Lenovo",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "HP",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Dell",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "MSI",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Gigabyte",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Samsung",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Logitech",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Kingston",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Epson",
+   "status": "ไม่พบข้อมูล",
+   "note": "",
+   "src": ""
+  }
+ ],
+ "brand_sim": {
+  "JIB": {
+   "share": {
+    "Apple": 4.8,
+    "ASUS": 20.8,
+    "Acer": 9.6,
+    "Lenovo": 7.2,
+    "HP": 2.4,
+    "Dell": 5.6,
+    "MSI": 12.0,
+    "Gigabyte": 11.2,
+    "Samsung": 6.4,
+    "Logitech": 7.2,
+    "Kingston": 8.8,
+    "Epson": 4.0
+   },
+   "rank": [
+    "ASUS",
+    "MSI",
+    "Gigabyte",
+    "Acer",
+    "Kingston",
+    "Lenovo",
+    "Logitech",
+    "Samsung",
+    "Dell",
+    "Apple",
+    "Epson",
+    "HP"
+   ],
+   "best": "ASUS",
+   "worst": "HP",
+   "mult": {
+    "ASUS": 2.6,
+    "MSI": 1.5,
+    "Gigabyte": 1.4,
+    "Acer": 1.2,
+    "Kingston": 1.1,
+    "Lenovo": 0.9,
+    "Logitech": 0.9,
+    "Samsung": 0.8,
+    "Dell": 0.7,
+    "Apple": 0.6,
+    "Epson": 0.5,
+    "HP": 0.3
+   }
+  },
+  "Banana IT (COM7)": {
+   "share": {
+    "Apple": 26.0,
+    "ASUS": 8.9,
+    "Acer": 8.9,
+    "Lenovo": 6.5,
+    "HP": 5.7,
+    "Dell": 3.3,
+    "MSI": 4.9,
+    "Gigabyte": 4.1,
+    "Samsung": 13.0,
+    "Logitech": 9.8,
+    "Kingston": 6.5,
+    "Epson": 2.4
+   },
+   "rank": [
+    "Apple",
+    "Samsung",
+    "Logitech",
+    "ASUS",
+    "Acer",
+    "Lenovo",
+    "Kingston",
+    "HP",
+    "MSI",
+    "Gigabyte",
+    "Dell",
+    "Epson"
+   ],
+   "best": "Apple",
+   "worst": "Epson",
+   "mult": {
+    "Apple": 3.2,
+    "Samsung": 1.6,
+    "ASUS": 1.1,
+    "Acer": 1.1,
+    "Logitech": 1.2,
+    "Kingston": 0.8,
+    "Lenovo": 0.8,
+    "HP": 0.7,
+    "Gigabyte": 0.5,
+    "MSI": 0.6,
+    "Dell": 0.4,
+    "Epson": 0.3
+   }
+  },
+  "IT City": {
+   "share": {
+    "Apple": 14.1,
+    "ASUS": 7.8,
+    "Acer": 9.4,
+    "Lenovo": 10.2,
+    "HP": 11.7,
+    "Dell": 7.0,
+    "MSI": 4.7,
+    "Gigabyte": 3.1,
+    "Samsung": 6.2,
+    "Logitech": 7.0,
+    "Kingston": 6.2,
+    "Epson": 12.5
+   },
+   "rank": [
+    "Apple",
+    "Epson",
+    "HP",
+    "Lenovo",
+    "Acer",
+    "ASUS",
+    "Dell",
+    "Logitech",
+    "Samsung",
+    "Kingston",
+    "MSI",
+    "Gigabyte"
+   ],
+   "best": "Apple",
+   "worst": "Gigabyte",
+   "mult": {
+    "Apple": 1.8,
+    "HP": 1.5,
+    "Epson": 1.6,
+    "Lenovo": 1.3,
+    "Acer": 1.2,
+    "ASUS": 1.0,
+    "Dell": 0.9,
+    "Logitech": 0.9,
+    "Samsung": 0.8,
+    "Kingston": 0.8,
+    "MSI": 0.6,
+    "Gigabyte": 0.4
+   }
+  },
+  "Advice": {
+   "share": {
+    "Apple": 11.7,
+    "ASUS": 14.8,
+    "Acer": 8.6,
+    "Lenovo": 7.0,
+    "HP": 3.1,
+    "Dell": 4.7,
+    "MSI": 11.7,
+    "Gigabyte": 12.5,
+    "Samsung": 4.7,
+    "Logitech": 7.0,
+    "Kingston": 10.2,
+    "Epson": 3.9
+   },
+   "rank": [
+    "ASUS",
+    "Gigabyte",
+    "Apple",
+    "MSI",
+    "Kingston",
+    "Acer",
+    "Lenovo",
+    "Logitech",
+    "Dell",
+    "Samsung",
+    "Epson",
+    "HP"
+   ],
+   "best": "ASUS",
+   "worst": "HP",
+   "mult": {
+    "ASUS": 1.9,
+    "Gigabyte": 1.6,
+    "MSI": 1.5,
+    "Apple": 1.5,
+    "Kingston": 1.3,
+    "Acer": 1.1,
+    "Lenovo": 0.9,
+    "Logitech": 0.9,
+    "Dell": 0.6,
+    "Samsung": 0.6,
+    "Epson": 0.5,
+    "HP": 0.4
+   }
+  },
+  "Jaymart (JMART)": {
+   "share": {
+    "Apple": 35.1,
+    "ASUS": 2.1,
+    "Acer": 2.1,
+    "Lenovo": 3.1,
+    "HP": 1.0,
+    "Dell": 1.0,
+    "MSI": 1.0,
+    "Gigabyte": 1.0,
+    "Samsung": 37.1,
+    "Logitech": 8.2,
+    "Kingston": 7.2,
+    "Epson": 1.0
+   },
+   "rank": [
+    "Samsung",
+    "Apple",
+    "Logitech",
+    "Kingston",
+    "Lenovo",
+    "ASUS",
+    "Acer",
+    "HP",
+    "Dell",
+    "MSI",
+    "Gigabyte",
+    "Epson"
+   ],
+   "best": "Samsung",
+   "worst": "Epson",
+   "mult": {
+    "Samsung": 3.6,
+    "Apple": 3.4,
+    "Logitech": 0.8,
+    "Kingston": 0.7,
+    "Lenovo": 0.3,
+    "Acer": 0.2,
+    "ASUS": 0.2,
+    "HP": 0.1,
+    "Dell": 0.1,
+    "MSI": 0.1,
+    "Gigabyte": 0.1,
+    "Epson": 0.1
+   }
+  }
+ },
+ "brand_sim_note": "สมมติฐานของทีม (ข้อมูลจำลอง) ส่วนแบ่ง = น้ำหนักตามจุดเด่นของร้าน (เช่น JIB เด่นเกมมิ่ง/ประกอบเอง) ปรับให้รวม 100% ไม่ใช่ยอดขายจริงของร้านนั้น",
+ "prov": {
+  "กรุงเทพฯ": {
+   "en": "Bangkok",
+   "lat": 13.75,
+   "lon": 100.5,
+   "region": "กรุงเทพฯและปริมณฑล"
+  },
+  "นนทบุรี": {
+   "en": "Nonthaburi",
+   "lat": 13.86,
+   "lon": 100.52,
+   "region": "กรุงเทพฯและปริมณฑล"
+  },
+  "ปทุมธานี": {
+   "en": "Pathum Thani",
+   "lat": 14.02,
+   "lon": 100.53,
+   "region": "กรุงเทพฯและปริมณฑล"
+  },
+  "สมุทรปราการ": {
+   "en": "Samut Prakan",
+   "lat": 13.6,
+   "lon": 100.6,
+   "region": "กรุงเทพฯและปริมณฑล"
+  },
+  "นครปฐม": {
+   "en": "Nakhon Pathom",
+   "lat": 13.82,
+   "lon": 100.06,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "สมุทรสาคร": {
+   "en": "Samut Sakhon",
+   "lat": 13.55,
+   "lon": 100.27,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "อยุธยา": {
+   "en": "Phra Nakhon Si Ayutthaya",
+   "lat": 14.35,
+   "lon": 100.57,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "สระบุรี": {
+   "en": "Saraburi",
+   "lat": 14.53,
+   "lon": 100.91,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "ลพบุรี": {
+   "en": "Lop Buri",
+   "lat": 14.8,
+   "lon": 100.62,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "สิงห์บุรี": {
+   "en": "Sing Buri",
+   "lat": 14.89,
+   "lon": 100.4,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "อ่างทอง": {
+   "en": "Ang Thong",
+   "lat": 14.59,
+   "lon": 100.45,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "ชัยนาท": {
+   "en": "Chai Nat",
+   "lat": 15.19,
+   "lon": 100.13,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "สุพรรณบุรี": {
+   "en": "Suphan Buri",
+   "lat": 14.47,
+   "lon": 100.12,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "นครนายก": {
+   "en": "Nakhon Nayok",
+   "lat": 14.2,
+   "lon": 101.21,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "สมุทรสงคราม": {
+   "en": "Samut Songkhram",
+   "lat": 13.41,
+   "lon": 100.0,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "ราชบุรี": {
+   "en": "Ratchaburi",
+   "lat": 13.53,
+   "lon": 99.81,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "เพชรบุรี": {
+   "en": "Phetchaburi",
+   "lat": 13.11,
+   "lon": 99.94,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "กาญจนบุรี": {
+   "en": "Kanchanaburi",
+   "lat": 14.02,
+   "lon": 99.53,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "ประจวบคีรีขันธ์": {
+   "en": "Prachuap Khiri Khan",
+   "lat": 11.81,
+   "lon": 99.8,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "ฉะเชิงเทรา": {
+   "en": "Chachoengsao",
+   "lat": 13.69,
+   "lon": 101.07,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "ชลบุรี": {
+   "en": "Chonburi",
+   "lat": 13.36,
+   "lon": 100.98,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "ระยอง": {
+   "en": "Rayong",
+   "lat": 12.68,
+   "lon": 101.28,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "ปราจีนบุรี": {
+   "en": "Prachinburi",
+   "lat": 14.05,
+   "lon": 101.37,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "จันทบุรี": {
+   "en": "Chanthaburi",
+   "lat": 12.61,
+   "lon": 102.1,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "สระแก้ว": {
+   "en": "Sa Kaeo",
+   "lat": 13.82,
+   "lon": 102.07,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "ตราด": {
+   "en": "Trat",
+   "lat": 12.24,
+   "lon": 102.52,
+   "region": "ภาคกลางและตะวันออก"
+  },
+  "เชียงใหม่": {
+   "en": "Chiang Mai",
+   "lat": 18.79,
+   "lon": 98.98,
+   "region": "ภาคเหนือ"
+  },
+  "เชียงราย": {
+   "en": "Chiang Rai",
+   "lat": 19.91,
+   "lon": 99.83,
+   "region": "ภาคเหนือ"
+  },
+  "ลำปาง": {
+   "en": "Lampang",
+   "lat": 18.29,
+   "lon": 99.49,
+   "region": "ภาคเหนือ"
+  },
+  "ลำพูน": {
+   "en": "Lamphun",
+   "lat": 18.58,
+   "lon": 99.01,
+   "region": "ภาคเหนือ"
+  },
+  "แพร่": {
+   "en": "Phrae",
+   "lat": 18.14,
+   "lon": 100.14,
+   "region": "ภาคเหนือ"
+  },
+  "พะเยา": {
+   "en": "Phayao",
+   "lat": 19.17,
+   "lon": 99.9,
+   "region": "ภาคเหนือ"
+  },
+  "น่าน": {
+   "en": "Nan",
+   "lat": 18.78,
+   "lon": 100.78,
+   "region": "ภาคเหนือ"
+  },
+  "แม่ฮ่องสอน": {
+   "en": "Mae Hong Son",
+   "lat": 19.3,
+   "lon": 97.97,
+   "region": "ภาคเหนือ"
+  },
+  "อุตรดิตถ์": {
+   "en": "Uttaradit",
+   "lat": 17.63,
+   "lon": 100.1,
+   "region": "ภาคเหนือ"
+  },
+  "สุโขทัย": {
+   "en": "Sukhothai",
+   "lat": 17.01,
+   "lon": 99.82,
+   "region": "ภาคเหนือ"
+  },
+  "พิษณุโลก": {
+   "en": "Phitsanulok",
+   "lat": 16.82,
+   "lon": 100.26,
+   "region": "ภาคเหนือ"
+  },
+  "พิจิตร": {
+   "en": "Phichit",
+   "lat": 16.44,
+   "lon": 100.35,
+   "region": "ภาคเหนือ"
+  },
+  "เพชรบูรณ์": {
+   "en": "Phetchabun",
+   "lat": 16.42,
+   "lon": 101.16,
+   "region": "ภาคเหนือ"
+  },
+  "กำแพงเพชร": {
+   "en": "Kamphaeng Phet",
+   "lat": 16.48,
+   "lon": 99.52,
+   "region": "ภาคเหนือ"
+  },
+  "ตาก": {
+   "en": "Tak",
+   "lat": 16.88,
+   "lon": 99.13,
+   "region": "ภาคเหนือ"
+  },
+  "นครสวรรค์": {
+   "en": "Nakhon Sawan",
+   "lat": 15.7,
+   "lon": 100.14,
+   "region": "ภาคเหนือ"
+  },
+  "อุทัยธานี": {
+   "en": "Uthai Thani",
+   "lat": 15.38,
+   "lon": 100.03,
+   "region": "ภาคเหนือ"
+  },
+  "สกลนคร": {
+   "en": "Sakon Nakhon",
+   "lat": 17.16,
+   "lon": 104.15,
+   "region": "ภาคอีสาน"
+  },
+  "นครพนม": {
+   "en": "Nakhon Phanom",
+   "lat": 17.41,
+   "lon": 104.78,
+   "region": "ภาคอีสาน"
+  },
+  "ศรีสะเกษ": {
+   "en": "Si Sa Ket",
+   "lat": 15.12,
+   "lon": 104.32,
+   "region": "ภาคอีสาน"
+  },
+  "สุรินทร์": {
+   "en": "Surin",
+   "lat": 14.88,
+   "lon": 103.49,
+   "region": "ภาคอีสาน"
+  },
+  "บุรีรัมย์": {
+   "en": "Buri Ram",
+   "lat": 14.99,
+   "lon": 103.1,
+   "region": "ภาคอีสาน"
+  },
+  "อุดรธานี": {
+   "en": "Udon Thani",
+   "lat": 17.41,
+   "lon": 102.79,
+   "region": "ภาคอีสาน"
+  },
+  "มหาสารคาม": {
+   "en": "Maha Sarakham",
+   "lat": 16.18,
+   "lon": 103.3,
+   "region": "ภาคอีสาน"
+  },
+  "อุบลราชธานี": {
+   "en": "Ubon Ratchathani",
+   "lat": 15.24,
+   "lon": 104.85,
+   "region": "ภาคอีสาน"
+  },
+  "ร้อยเอ็ด": {
+   "en": "Roi Et",
+   "lat": 16.05,
+   "lon": 103.65,
+   "region": "ภาคอีสาน"
+  },
+  "มุกดาหาร": {
+   "en": "Mukdahan",
+   "lat": 16.54,
+   "lon": 104.72,
+   "region": "ภาคอีสาน"
+  },
+  "ยโสธร": {
+   "en": "Yasothon",
+   "lat": 15.79,
+   "lon": 104.14,
+   "region": "ภาคอีสาน"
+  },
+  "นครราชสีมา": {
+   "en": "Nakhon Ratchasima",
+   "lat": 14.97,
+   "lon": 102.1,
+   "region": "ภาคอีสาน"
+  },
+  "ชัยภูมิ": {
+   "en": "Chaiyaphum",
+   "lat": 15.81,
+   "lon": 102.03,
+   "region": "ภาคอีสาน"
+  },
+  "เลย": {
+   "en": "Loei",
+   "lat": 17.49,
+   "lon": 101.73,
+   "region": "ภาคอีสาน"
+  },
+  "ขอนแก่น": {
+   "en": "Khon Kaen",
+   "lat": 16.44,
+   "lon": 102.83,
+   "region": "ภาคอีสาน"
+  },
+  "อำนาจเจริญ": {
+   "en": "Amnat Charoen",
+   "lat": 15.86,
+   "lon": 104.63,
+   "region": "ภาคอีสาน"
+  },
+  "กาฬสินธุ์": {
+   "en": "Kalasin",
+   "lat": 16.43,
+   "lon": 103.51,
+   "region": "ภาคอีสาน"
+  },
+  "บึงกาฬ": {
+   "en": "Bueng Kan",
+   "lat": 18.36,
+   "lon": 103.65,
+   "region": "ภาคอีสาน"
+  },
+  "หนองคาย": {
+   "en": "Nong Khai",
+   "lat": 17.88,
+   "lon": 102.74,
+   "region": "ภาคอีสาน"
+  },
+  "หนองบัวลำภู": {
+   "en": "Nong Bua Lamphu",
+   "lat": 17.2,
+   "lon": 102.44,
+   "region": "ภาคอีสาน"
+  },
+  "สุราษฎร์ธานี": {
+   "en": "Surat Thani",
+   "lat": 9.14,
+   "lon": 99.33,
+   "region": "ภาคใต้"
+  },
+  "สงขลา": {
+   "en": "Songkhla",
+   "lat": 7.01,
+   "lon": 100.47,
+   "region": "ภาคใต้"
+  },
+  "ชุมพร": {
+   "en": "Chumphon",
+   "lat": 10.49,
+   "lon": 99.18,
+   "region": "ภาคใต้"
+  },
+  "นครศรีธรรมราช": {
+   "en": "Nakhon Si Thammarat",
+   "lat": 8.43,
+   "lon": 99.96,
+   "region": "ภาคใต้"
+  },
+  "ภูเก็ต": {
+   "en": "Phuket",
+   "lat": 7.88,
+   "lon": 98.39,
+   "region": "ภาคใต้"
+  },
+  "ตรัง": {
+   "en": "Trang",
+   "lat": 7.56,
+   "lon": 99.61,
+   "region": "ภาคใต้"
+  },
+  "ปัตตานี": {
+   "en": "Pattani",
+   "lat": 6.87,
+   "lon": 101.25,
+   "region": "ภาคใต้"
+  },
+  "นราธิวาส": {
+   "en": "Narathiwat",
+   "lat": 6.43,
+   "lon": 101.82,
+   "region": "ภาคใต้"
+  },
+  "พัทลุง": {
+   "en": "Phatthalung",
+   "lat": 7.62,
+   "lon": 100.08,
+   "region": "ภาคใต้"
+  },
+  "ยะลา": {
+   "en": "Yala",
+   "lat": 6.54,
+   "lon": 101.28,
+   "region": "ภาคใต้"
+  },
+  "ระนอง": {
+   "en": "Ranong",
+   "lat": 9.96,
+   "lon": 98.64,
+   "region": "ภาคใต้"
+  },
+  "พังงา": {
+   "en": "Phang Nga",
+   "lat": 8.45,
+   "lon": 98.53,
+   "region": "ภาคใต้"
+  },
+  "สตูล": {
+   "en": "Satun",
+   "lat": 6.62,
+   "lon": 100.07,
+   "region": "ภาคใต้"
+  },
+  "กระบี่": {
+   "en": "Krabi",
+   "lat": 8.09,
+   "lon": 98.91,
+   "region": "ภาคใต้"
+  }
+ },
+ "sources": {
+  "com7_fy": "https://www.infoquest.co.th/?p=572022",
+  "com7_q1": "https://lssmedia.setlink.set.or.th/2026/3M/COM7-3M69-ListedCompanySnapshot-EN.html",
+  "com7_ir": "https://www.pressreader.com/thailand/bangkok-post/20170517/281947427779099",
+  "bnn": "https://insiderone.com/case-studies/banana/",
+  "com7_close": "https://www.infoquest.co.th/?p=522311",
+  "it_sw": "https://simplywall.st/stocks/th/retail/set-it/it-city-shares/future",
+  "it_bb": "https://www.brandbuffet.in.th/tag/%e0%b9%84%e0%b8%ad%e0%b8%97%e0%b8%b5%e0%b8%8b%e0%b8%b4%e0%b8%95%e0%b8%b5%e0%b9%89/",
+  "it_pr": "https://pressreader.com/thailand/bangkok-post/20150303/282900909048293",
+  "adv": "https://www.infoquest.co.th/?p=572013",
+  "adv_9m": "https://lssmedia.setlink.set.or.th/2025/9M/ADVICE-9M68-ListedCompanySnapshot-EN.html",
+  "jmart_pr": "https://www.prachachat.net/tech/news-1983234",
+  "asus_dealer": "https://www.asus.com/th/About_ASUS/asus-dealer",
+  "jib_8315": "https://www.jib.co.th/web/newsandpromotion/news_detail/8315",
+  "jib_cat": "https://www.jib.co.th/web/product/product_category",
+  "bnn_brand": "https://www.bnn.in.th/th/p/shop-by-brand-1",
+  "adv_apple": "https://www.advice.co.th/article/news-review/4926",
+  "it_zawya": "https://www.zawya.com/company/4295893409/it-city",
+  "com7_apple": "https://www.magzter.com/ja/stories/newspaper/Bangkok-Post/COM7-TARGETS-UPCOUNTRY-EXPANSION",
+  "jib_br": "https://www.jib.co.th/web/branch/",
+  "jib_77": "https://www.jib.co.th/web/newsandpromotion/news_detail/8135/GRAND-OPENING--%E0%B9%80%E0%B8%88%E0%B9%84%E0%B8%AD%E0%B8%9A%E0%B8%B5-%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2%E0%B8%95%E0%B8%B2%E0%B8%81",
+  "jib_pro": "https://www.jib.co.th/web/newsandpromotion/news_detail/8242",
+  "jib_cm": "https://www.jib.co.th/web/reading/reading_page/7/8278",
+  "jib_mob": "https://www.brandbuffet.in.th/2025/08/jib-mobile-at-fashion-island/",
+  "jib_about": "https://www.jib.co.th/web/reading/reading_page/7/8251",
+  "commart": "https://en.thairath.co.th/lifestyle/life/2915839",
+  "jmart": "https://www.mitihoon.com/?p=616765",
+  "jmart_ms": "https://www.prachachat.net/ict/news-1983234"
+ },
+ "marketing_fill": {
+  "ด้าน": [
+   "สินค้า",
+   "ราคา/โปรโมชั่น",
+   "ช่องทาง/ทำเล",
+   "ผ่อนชำระ/การเงิน",
+   "บริการและออนไลน์",
+   "กิจกรรม/แผนขยาย"
+  ],
+  "JIB": [
+   "ครบทุกหมวดไอที + คอมเซ็ตแบรนด์ตัวเอง (JIB Maru, Zarukon) + แยกร้านมือถือ JIB Mobile",
+   "เปิดสาขาใหม่ลดสูงสุด 50-60% · วันเปิดสาขาที่ 77 ขายของราคา 77 บาท 1 วัน",
+   "ครบ 77 จังหวัด 139 สาขา ทั้งในห้าง (Central, Robinson, Big C) และตึกคอม",
+   "ผ่อน 0% นานสูงสุด 36 เดือน (หน้าร้าน) และ 48 เดือนในงาน Commart · ร่วมบัตรเครดิต/บัตรกดเงินสด",
+   "ขายออนไลน์ + บริการติดตั้งนอกสถานที่ (onsite service)",
+   "ร่วมงาน Commart · ASUS Brand Day x JIB · ตั้งเป้า JIB Mobile 80-100 สาขาใน 3 ปี"
+  ],
+  "Banana IT (COM7)": [
+   "สินค้ากว่า 10,000 รายการ 500+ แบรนด์ ไอที แก็ดเจ็ต ไลฟ์สไตล์ + Studio7 สำหรับ Apple",
+   "ไม่พบข้อมูลโปรโมชั่นที่ยืนยันได้ในแหล่งที่ใช้",
+   "มากกว่า 1,300 จุดขาย (รวม Studio7/มือถือ) ปิดสาขาที่ขายต่ำกว่า 1 ล้านบาท/เดือนแล้วเน้นร้านเรือธง",
+   "สินเชื่อผ่อนของตัวเอง UFUND สำหรับคนไม่มีบัตรเครดิต + ประกัน",
+   "ส่งฟรีทั่วไทย ส่งเร็ว 3 ชั่วโมง (กทม.) รับของที่สาขา 300+ แห่ง เก็บเงินปลายทาง",
+   "ตั้งเป้ารายได้ปี 2569 โต 10% · ขยายร้านเดี่ยว Studio7 อย่างน้อย 30 สาขา/ปี"
+  ],
+  "IT City": [
+   "สินค้ากว่า 10,000 รายการภายใต้หลังคาเดียว คอมพิวเตอร์ มือถือ หมึก อุปกรณ์สำนักงาน",
+   "จุดขาย \"Everyday Exhibition, Everyday Promotion\" (จัดโปรทุกวัน)",
+   "330 แห่งทั่วประเทศ หน้าร้านเป็นช่องทางรายได้หลัก",
+   "ไม่พบข้อมูลที่ยืนยันได้ในแหล่งที่ใช้",
+   "ซื้อหน้าร้านแบบ Cash & Carry หรือสั่งออนไลน์พร้อมจัดส่ง",
+   "ร่วมงาน Commart · 9 เดือนแรกปี 2567 รายได้ +10.6% กำไร +14.4%"
+  ],
+  "Advice": [
+   "ขายปลีกไอที คอมประกอบ (DIY) โน้ตบุ๊ก เดสก์ท็อป + มุมมือถือ Android 100 / Apple 67 สาขา",
+   "ไม่พบข้อมูลโปรโมชั่นที่ยืนยันได้ในแหล่งที่ใช้",
+   "125 สาขาเอง + 239 แฟรนไชส์ ส่วนใหญ่ต่างจังหวัด",
+   "ไม่พบข้อมูลที่ยืนยันได้ในแหล่งที่ใช้",
+   "ขายส่ง/ตัวแทน (dealer) 28% ของรายได้ + ออนไลน์",
+   "ตั้งเป้ารายได้ปี 2569 โต 20-25% ขยาย iStore (Apple) ดึงลูกค้าพรีเมียม"
+  ],
+  "Jaymart (JMART)": [
+   "มือถือและแก็ดเจ็ต ปรับร้านเป็น Smart Gadget Destination (ไม่ใช่ร้านคอมพิวเตอร์)",
+   "ไม่พบข้อมูลโปรโมชั่นที่ยืนยันได้ในแหล่งที่ใช้",
+   "ราว 300 สาขา ตั้งเป้า 400 สาขา เพิ่มร้านตู้คอนเทนเนอร์หน้าร้านสะดวกซื้อและห้างเล็กต่างจังหวัด",
+   "สินเชื่อมือถือออนไลน์ ตั้งเป้ายอดขายผ่านสินเชื่อราว 5,000 ล้านบาทในปี 2569 (+60%)",
+   "ผ่อนมือถือออนไลน์ครบวงจรและช่องทางสาขา",
+   "ตั้งเป้ารายได้ Jaymart Mobile ปี 2569 ราว 15,000 ล้านบาท (+50%) และปรับแบรนด์เจาะ Gen Z"
+  ]
+ },
+ "marketing_simmask": {
+  "JIB": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "Banana IT (COM7)": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "IT City": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "Advice": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "Jaymart (JMART)": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "presence_fill": [
+  {
+   "store": "JIB",
+   "brand": "Apple",
+   "status": "วางขาย",
+   "note": "เมนู Apple Products (Mac iPad iPhone)",
+   "src": "https://www.jib.co.th/web/product/product_category",
+   "simulated": false
+  },
+  {
+   "store": "JIB",
+   "brand": "ASUS",
+   "status": "ดัน",
+   "note": "จัดงาน ASUS Brand Day x JIB",
+   "src": "https://www.jib.co.th/web/newsandpromotion/news_detail/8315",
+   "simulated": false
+  },
+  {
+   "store": "JIB",
+   "brand": "Acer",
+   "status": "ดัน",
+   "note": "โปรจอ Acer Nitro 27 นิ้ว ลด 2,050 บาท",
+   "src": "https://www.jib.co.th/web/newsandpromotion/news_detail/8315",
+   "simulated": false
+  },
+  {
+   "store": "JIB",
+   "brand": "Lenovo",
+   "status": "วางขาย",
+   "note": "เมนูโน้ตบุ๊ก/เดสก์ท็อป/จอ",
+   "src": "https://www.jib.co.th/web/product/product_category",
+   "simulated": false
+  },
+  {
+   "store": "JIB",
+   "brand": "HP",
+   "status": "ดัน",
+   "note": "โปรโน้ตบุ๊ก HP OmniBook ลด 4,000 บาท",
+   "src": "https://www.jib.co.th/web/newsandpromotion/news_detail/8315",
+   "simulated": false
+  },
+  {
+   "store": "JIB",
+   "brand": "Dell",
+   "status": "วางขาย",
+   "note": "เมนูโน้ตบุ๊ก/เดสก์ท็อป/จอ",
+   "src": "https://www.jib.co.th/web/product/product_category",
+   "simulated": false
+  },
+  {
+   "store": "JIB",
+   "brand": "MSI",
+   "status": "วางขาย",
+   "note": "เมนูโน้ตบุ๊กเกมมิ่ง/จอ",
+   "src": "https://www.jib.co.th/web/product/product_category",
+   "simulated": false
+  },
+  {
+   "store": "JIB",
+   "brand": "Gigabyte",
+   "status": "วางขาย",
+   "note": "เมนูโน้ตบุ๊กเกมมิ่ง/เดสก์ท็อป/จอ",
+   "src": "https://www.jib.co.th/web/product/product_category",
+   "simulated": false
+  },
+  {
+   "store": "JIB",
+   "brand": "Samsung",
+   "status": "วางขาย",
+   "note": "เมนูจอคอมพิวเตอร์",
+   "src": "https://www.jib.co.th/web/branch/",
+   "simulated": false
+  },
+  {
+   "store": "JIB",
+   "brand": "Logitech",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 7.2%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "JIB",
+   "brand": "Kingston",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 8.8%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "JIB",
+   "brand": "Epson",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 4.0%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Apple",
+   "status": "ดัน",
+   "note": "ร้าน Studio7 สำหรับ Apple และตั้งเป้าขยาย 30 สาขา/ปี",
+   "src": "https://www.magzter.com/ja/stories/newspaper/Bangkok-Post/COM7-TARGETS-UPCOUNTRY-EXPANSION",
+   "simulated": false
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "ASUS",
+   "status": "วางขาย",
+   "note": "หน้า Shop by Brand ของ BNN",
+   "src": "https://www.bnn.in.th/th/p/shop-by-brand-1",
+   "simulated": false
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Acer",
+   "status": "วางขาย",
+   "note": "หน้า Shop by Brand ของ BNN",
+   "src": "https://www.bnn.in.th/th/p/shop-by-brand-1",
+   "simulated": false
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Lenovo",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 6.5%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "HP",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 5.7%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Dell",
+   "status": "ขายน้อย/ไม่วาง (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 3.3%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "MSI",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 4.9%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Gigabyte",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 4.1%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Samsung",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 13.0%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Logitech",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 9.8%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Kingston",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 6.5%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Banana IT (COM7)",
+   "brand": "Epson",
+   "status": "ขายน้อย/ไม่วาง (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 2.4%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "IT City",
+   "brand": "Apple",
+   "status": "วางขาย",
+   "note": "ขาย Apple ผ่านบริษัทในเครือ SPVI (iStudio ฯลฯ)",
+   "src": "https://www.zawya.com/company/4295893409/it-city",
+   "simulated": false
+  },
+  {
+   "store": "IT City",
+   "brand": "ASUS",
+   "status": "วางขาย",
+   "note": "อยู่ในรายชื่อตัวแทนจำหน่ายของ ASUS",
+   "src": "https://www.asus.com/th/About_ASUS/asus-dealer",
+   "simulated": false
+  },
+  {
+   "store": "IT City",
+   "brand": "Acer",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 9.4%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "IT City",
+   "brand": "Lenovo",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 10.2%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "IT City",
+   "brand": "HP",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 11.7%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "IT City",
+   "brand": "Dell",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 7.0%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "IT City",
+   "brand": "MSI",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 4.7%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "IT City",
+   "brand": "Gigabyte",
+   "status": "ขายน้อย/ไม่วาง (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 3.1%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "IT City",
+   "brand": "Samsung",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 6.2%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "IT City",
+   "brand": "Logitech",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 7.0%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "IT City",
+   "brand": "Kingston",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 6.2%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "IT City",
+   "brand": "Epson",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 12.5%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Advice",
+   "brand": "Apple",
+   "status": "ดัน",
+   "note": "ตัวแทน Apple อย่างเป็นทางการ และขยาย Advice iStore",
+   "src": "https://www.advice.co.th/article/news-review/4926",
+   "simulated": false
+  },
+  {
+   "store": "Advice",
+   "brand": "ASUS",
+   "status": "วางขาย",
+   "note": "อยู่ในรายชื่อตัวแทนจำหน่ายของ ASUS",
+   "src": "https://www.asus.com/th/About_ASUS/asus-dealer",
+   "simulated": false
+  },
+  {
+   "store": "Advice",
+   "brand": "Acer",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 8.6%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Advice",
+   "brand": "Lenovo",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 7.0%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Advice",
+   "brand": "HP",
+   "status": "ขายน้อย/ไม่วาง (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 3.1%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Advice",
+   "brand": "Dell",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 4.7%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Advice",
+   "brand": "MSI",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 11.7%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Advice",
+   "brand": "Gigabyte",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 12.5%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Advice",
+   "brand": "Samsung",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 4.7%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Advice",
+   "brand": "Logitech",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 7.0%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Advice",
+   "brand": "Kingston",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 10.2%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Advice",
+   "brand": "Epson",
+   "status": "ขายน้อย/ไม่วาง (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 3.9%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Apple",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 35.1%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "ASUS",
+   "status": "ขายน้อย/ไม่วาง (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 2.1%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Acer",
+   "status": "ขายน้อย/ไม่วาง (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 2.1%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Lenovo",
+   "status": "ขายน้อย/ไม่วาง (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 3.1%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "HP",
+   "status": "ขายน้อย/ไม่วาง (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 1.0%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Dell",
+   "status": "ขายน้อย/ไม่วาง (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 1.0%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "MSI",
+   "status": "ขายน้อย/ไม่วาง (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 1.0%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Gigabyte",
+   "status": "ขายน้อย/ไม่วาง (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 1.0%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Samsung",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 37.1%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Logitech",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 8.2%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Kingston",
+   "status": "วางขาย (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 7.2%",
+   "src": "",
+   "simulated": true
+  },
+  {
+   "store": "Jaymart (JMART)",
+   "brand": "Epson",
+   "status": "ขายน้อย/ไม่วาง (จำลอง)",
+   "note": "จำลองจากส่วนแบ่งสมมติ 1.0%",
+   "src": "",
+   "simulated": true
+  }
+ ],
+ "branch_sim": [
+  {
+   "store": "Banana IT",
+   "province": "กระบี่",
+   "region": "ภาคใต้",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 170
+  },
+  {
+   "store": "Banana IT",
+   "province": "กาญจนบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "กาฬสินธุ์",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "กำแพงเพชร",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ขอนแก่น",
+   "region": "ภาคอีสาน",
+   "n": 19
+  },
+  {
+   "store": "Banana IT",
+   "province": "จันทบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ฉะเชิงเทรา",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ชลบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 67
+  },
+  {
+   "store": "Banana IT",
+   "province": "ชัยนาท",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ชัยภูมิ",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ชุมพร",
+   "region": "ภาคใต้",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ตรัง",
+   "region": "ภาคใต้",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ตราด",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ตาก",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "นครนายก",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "นครปฐม",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 19
+  },
+  {
+   "store": "Banana IT",
+   "province": "นครพนม",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "นครราชสีมา",
+   "region": "ภาคอีสาน",
+   "n": 19
+  },
+  {
+   "store": "Banana IT",
+   "province": "นครศรีธรรมราช",
+   "region": "ภาคใต้",
+   "n": 19
+  },
+  {
+   "store": "Banana IT",
+   "province": "นครสวรรค์",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "นนทบุรี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 53
+  },
+  {
+   "store": "Banana IT",
+   "province": "นราธิวาส",
+   "region": "ภาคใต้",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "น่าน",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "บึงกาฬ",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "บุรีรัมย์",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ปทุมธานี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 46
+  },
+  {
+   "store": "Banana IT",
+   "province": "ประจวบคีรีขันธ์",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ปราจีนบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ปัตตานี",
+   "region": "ภาคใต้",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "พะเยา",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "พังงา",
+   "region": "ภาคใต้",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "พัทลุง",
+   "region": "ภาคใต้",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "พิจิตร",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "พิษณุโลก",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ภูเก็ต",
+   "region": "ภาคใต้",
+   "n": 19
+  },
+  {
+   "store": "Banana IT",
+   "province": "มหาสารคาม",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "มุกดาหาร",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ยะลา",
+   "region": "ภาคใต้",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ยโสธร",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ระนอง",
+   "region": "ภาคใต้",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ระยอง",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 26
+  },
+  {
+   "store": "Banana IT",
+   "province": "ราชบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 19
+  },
+  {
+   "store": "Banana IT",
+   "province": "ร้อยเอ็ด",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ลพบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ลำปาง",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ลำพูน",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "ศรีสะเกษ",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "สกลนคร",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "สงขลา",
+   "region": "ภาคใต้",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "สตูล",
+   "region": "ภาคใต้",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "สมุทรปราการ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 32
+  },
+  {
+   "store": "Banana IT",
+   "province": "สมุทรสงคราม",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "สมุทรสาคร",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "สระบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "สระแก้ว",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "สิงห์บุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "สุพรรณบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "สุราษฎร์ธานี",
+   "region": "ภาคใต้",
+   "n": 19
+  },
+  {
+   "store": "Banana IT",
+   "province": "สุรินทร์",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "สุโขทัย",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "หนองคาย",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "หนองบัวลำภู",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "อยุธยา",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 26
+  },
+  {
+   "store": "Banana IT",
+   "province": "อำนาจเจริญ",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "อุดรธานี",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "อุตรดิตถ์",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "อุทัยธานี",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "อุบลราชธานี",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "อ่างทอง",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "เชียงราย",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "เชียงใหม่",
+   "region": "ภาคเหนือ",
+   "n": 26
+  },
+  {
+   "store": "Banana IT",
+   "province": "เพชรบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "เพชรบูรณ์",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "เลย",
+   "region": "ภาคอีสาน",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "แพร่",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Banana IT",
+   "province": "แม่ฮ่องสอน",
+   "region": "ภาคเหนือ",
+   "n": 12
+  },
+  {
+   "store": "Advice",
+   "province": "กระบี่",
+   "region": "ภาคใต้",
+   "n": 2
+  },
+  {
+   "store": "Advice",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 16
+  },
+  {
+   "store": "Advice",
+   "province": "กาญจนบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 2
+  },
+  {
+   "store": "Advice",
+   "province": "กาฬสินธุ์",
+   "region": "ภาคอีสาน",
+   "n": 2
+  },
+  {
+   "store": "Advice",
+   "province": "กำแพงเพชร",
+   "region": "ภาคเหนือ",
+   "n": 2
+  },
+  {
+   "store": "Advice",
+   "province": "ขอนแก่น",
+   "region": "ภาคอีสาน",
+   "n": 2
+  },
+  {
+   "store": "Advice",
+   "province": "จันทบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ฉะเชิงเทรา",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ชลบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 7
+  },
+  {
+   "store": "Advice",
+   "province": "ชัยนาท",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ชัยภูมิ",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ชุมพร",
+   "region": "ภาคใต้",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ตรัง",
+   "region": "ภาคใต้",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ตราด",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ตาก",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "นครนายก",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "นครปฐม",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 2
+  },
+  {
+   "store": "Advice",
+   "province": "นครพนม",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "นครราชสีมา",
+   "region": "ภาคอีสาน",
+   "n": 2
+  },
+  {
+   "store": "Advice",
+   "province": "นครศรีธรรมราช",
+   "region": "ภาคใต้",
+   "n": 2
+  },
+  {
+   "store": "Advice",
+   "province": "นครสวรรค์",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "นนทบุรี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 5
+  },
+  {
+   "store": "Advice",
+   "province": "นราธิวาส",
+   "region": "ภาคใต้",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "น่าน",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "บึงกาฬ",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "บุรีรัมย์",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ปทุมธานี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 5
+  },
+  {
+   "store": "Advice",
+   "province": "ประจวบคีรีขันธ์",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ปราจีนบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ปัตตานี",
+   "region": "ภาคใต้",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "พะเยา",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "พังงา",
+   "region": "ภาคใต้",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "พัทลุง",
+   "region": "ภาคใต้",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "พิจิตร",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "พิษณุโลก",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ภูเก็ต",
+   "region": "ภาคใต้",
+   "n": 2
+  },
+  {
+   "store": "Advice",
+   "province": "มหาสารคาม",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "มุกดาหาร",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ยะลา",
+   "region": "ภาคใต้",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ยโสธร",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ระนอง",
+   "region": "ภาคใต้",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ระยอง",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Advice",
+   "province": "ราชบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 2
+  },
+  {
+   "store": "Advice",
+   "province": "ร้อยเอ็ด",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ลพบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ลำปาง",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ลำพูน",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "ศรีสะเกษ",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "สกลนคร",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "สงขลา",
+   "region": "ภาคใต้",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "สตูล",
+   "region": "ภาคใต้",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "สมุทรปราการ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 3
+  },
+  {
+   "store": "Advice",
+   "province": "สมุทรสงคราม",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "สมุทรสาคร",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "สระบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "สระแก้ว",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "สิงห์บุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "สุพรรณบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "สุราษฎร์ธานี",
+   "region": "ภาคใต้",
+   "n": 2
+  },
+  {
+   "store": "Advice",
+   "province": "สุรินทร์",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "สุโขทัย",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "หนองคาย",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "หนองบัวลำภู",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "อยุธยา",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Advice",
+   "province": "อำนาจเจริญ",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "อุดรธานี",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "อุตรดิตถ์",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "อุทัยธานี",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "อุบลราชธานี",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "อ่างทอง",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "เชียงราย",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "เชียงใหม่",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "Advice",
+   "province": "เพชรบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "เพชรบูรณ์",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "เลย",
+   "region": "ภาคอีสาน",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "แพร่",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "Advice",
+   "province": "แม่ฮ่องสอน",
+   "region": "ภาคเหนือ",
+   "n": 1
+  },
+  {
+   "store": "IT City",
+   "province": "กระบี่",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 42
+  },
+  {
+   "store": "IT City",
+   "province": "กาญจนบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "กาฬสินธุ์",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "กำแพงเพชร",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ขอนแก่น",
+   "region": "ภาคอีสาน",
+   "n": 5
+  },
+  {
+   "store": "IT City",
+   "province": "จันทบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ฉะเชิงเทรา",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ชลบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 17
+  },
+  {
+   "store": "IT City",
+   "province": "ชัยนาท",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ชัยภูมิ",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ชุมพร",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ตรัง",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ตราด",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ตาก",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "นครนายก",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "นครปฐม",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 5
+  },
+  {
+   "store": "IT City",
+   "province": "นครพนม",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "นครราชสีมา",
+   "region": "ภาคอีสาน",
+   "n": 5
+  },
+  {
+   "store": "IT City",
+   "province": "นครศรีธรรมราช",
+   "region": "ภาคใต้",
+   "n": 5
+  },
+  {
+   "store": "IT City",
+   "province": "นครสวรรค์",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "นนทบุรี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 13
+  },
+  {
+   "store": "IT City",
+   "province": "นราธิวาส",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "น่าน",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "บึงกาฬ",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "บุรีรัมย์",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ปทุมธานี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 11
+  },
+  {
+   "store": "IT City",
+   "province": "ประจวบคีรีขันธ์",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ปราจีนบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ปัตตานี",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "พะเยา",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "พังงา",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "พัทลุง",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "พิจิตร",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "พิษณุโลก",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ภูเก็ต",
+   "region": "ภาคใต้",
+   "n": 5
+  },
+  {
+   "store": "IT City",
+   "province": "มหาสารคาม",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "มุกดาหาร",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ยะลา",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ยโสธร",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ระนอง",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ระยอง",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 6
+  },
+  {
+   "store": "IT City",
+   "province": "ราชบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 5
+  },
+  {
+   "store": "IT City",
+   "province": "ร้อยเอ็ด",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ลพบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ลำปาง",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ลำพูน",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "ศรีสะเกษ",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "สกลนคร",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "สงขลา",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "สตูล",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "สมุทรปราการ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 8
+  },
+  {
+   "store": "IT City",
+   "province": "สมุทรสงคราม",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "สมุทรสาคร",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "สระบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "สระแก้ว",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "สิงห์บุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "สุพรรณบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "สุราษฎร์ธานี",
+   "region": "ภาคใต้",
+   "n": 5
+  },
+  {
+   "store": "IT City",
+   "province": "สุรินทร์",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "สุโขทัย",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "หนองคาย",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "หนองบัวลำภู",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "อยุธยา",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 6
+  },
+  {
+   "store": "IT City",
+   "province": "อำนาจเจริญ",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "อุดรธานี",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "อุตรดิตถ์",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "อุทัยธานี",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "อุบลราชธานี",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "อ่างทอง",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "เชียงราย",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "เชียงใหม่",
+   "region": "ภาคเหนือ",
+   "n": 6
+  },
+  {
+   "store": "IT City",
+   "province": "เพชรบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "เพชรบูรณ์",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "เลย",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "แพร่",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "IT City",
+   "province": "แม่ฮ่องสอน",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "กระบี่",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "กรุงเทพฯ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 38
+  },
+  {
+   "store": "Jaymart",
+   "province": "กาญจนบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "กาฬสินธุ์",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "กำแพงเพชร",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ขอนแก่น",
+   "region": "ภาคอีสาน",
+   "n": 4
+  },
+  {
+   "store": "Jaymart",
+   "province": "จันทบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ฉะเชิงเทรา",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ชลบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 15
+  },
+  {
+   "store": "Jaymart",
+   "province": "ชัยนาท",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ชัยภูมิ",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ชุมพร",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ตรัง",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ตราด",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ตาก",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "นครนายก",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "นครปฐม",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 4
+  },
+  {
+   "store": "Jaymart",
+   "province": "นครพนม",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "นครราชสีมา",
+   "region": "ภาคอีสาน",
+   "n": 4
+  },
+  {
+   "store": "Jaymart",
+   "province": "นครศรีธรรมราช",
+   "region": "ภาคใต้",
+   "n": 4
+  },
+  {
+   "store": "Jaymart",
+   "province": "นครสวรรค์",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "นนทบุรี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 12
+  },
+  {
+   "store": "Jaymart",
+   "province": "นราธิวาส",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "น่าน",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "บึงกาฬ",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "บุรีรัมย์",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ปทุมธานี",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 10
+  },
+  {
+   "store": "Jaymart",
+   "province": "ประจวบคีรีขันธ์",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ปราจีนบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ปัตตานี",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "พะเยา",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "พังงา",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "พัทลุง",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "พิจิตร",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "พิษณุโลก",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ภูเก็ต",
+   "region": "ภาคใต้",
+   "n": 4
+  },
+  {
+   "store": "Jaymart",
+   "province": "มหาสารคาม",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "มุกดาหาร",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ยะลา",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ยโสธร",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ระนอง",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ระยอง",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 6
+  },
+  {
+   "store": "Jaymart",
+   "province": "ราชบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 4
+  },
+  {
+   "store": "Jaymart",
+   "province": "ร้อยเอ็ด",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ลพบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ลำปาง",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ลำพูน",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "ศรีสะเกษ",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "สกลนคร",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "สงขลา",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "สตูล",
+   "region": "ภาคใต้",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "สมุทรปราการ",
+   "region": "กรุงเทพฯและปริมณฑล",
+   "n": 7
+  },
+  {
+   "store": "Jaymart",
+   "province": "สมุทรสงคราม",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "สมุทรสาคร",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "สระบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "สระแก้ว",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "สิงห์บุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "สุพรรณบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "สุราษฎร์ธานี",
+   "region": "ภาคใต้",
+   "n": 4
+  },
+  {
+   "store": "Jaymart",
+   "province": "สุรินทร์",
+   "region": "ภาคอีสาน",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "สุโขทัย",
+   "region": "ภาคเหนือ",
+   "n": 3
+  },
+  {
+   "store": "Jaymart",
+   "province": "หนองคาย",
+   "region": "ภาคอีสาน",
+   "n": 2
+  },
+  {
+   "store": "Jaymart",
+   "province": "หนองบัวลำภู",
+   "region": "ภาคอีสาน",
+   "n": 2
+  },
+  {
+   "store": "Jaymart",
+   "province": "อยุธยา",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 6
+  },
+  {
+   "store": "Jaymart",
+   "province": "อำนาจเจริญ",
+   "region": "ภาคอีสาน",
+   "n": 2
+  },
+  {
+   "store": "Jaymart",
+   "province": "อุดรธานี",
+   "region": "ภาคอีสาน",
+   "n": 2
+  },
+  {
+   "store": "Jaymart",
+   "province": "อุตรดิตถ์",
+   "region": "ภาคเหนือ",
+   "n": 2
+  },
+  {
+   "store": "Jaymart",
+   "province": "อุทัยธานี",
+   "region": "ภาคเหนือ",
+   "n": 2
+  },
+  {
+   "store": "Jaymart",
+   "province": "อุบลราชธานี",
+   "region": "ภาคอีสาน",
+   "n": 2
+  },
+  {
+   "store": "Jaymart",
+   "province": "อ่างทอง",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 2
+  },
+  {
+   "store": "Jaymart",
+   "province": "เชียงราย",
+   "region": "ภาคเหนือ",
+   "n": 2
+  },
+  {
+   "store": "Jaymart",
+   "province": "เชียงใหม่",
+   "region": "ภาคเหนือ",
+   "n": 6
+  },
+  {
+   "store": "Jaymart",
+   "province": "เพชรบุรี",
+   "region": "ภาคกลางและตะวันออก",
+   "n": 2
+  },
+  {
+   "store": "Jaymart",
+   "province": "เพชรบูรณ์",
+   "region": "ภาคเหนือ",
+   "n": 2
+  },
+  {
+   "store": "Jaymart",
+   "province": "เลย",
+   "region": "ภาคอีสาน",
+   "n": 2
+  },
+  {
+   "store": "Jaymart",
+   "province": "แพร่",
+   "region": "ภาคเหนือ",
+   "n": 2
+  },
+  {
+   "store": "Jaymart",
+   "province": "แม่ฮ่องสอน",
+   "region": "ภาคเหนือ",
+   "n": 2
+  }
+ ],
+ "price_sim": [
+  {
+   "sku_id": "S133",
+   "sku_name": "Samsung MN-02",
+   "brand": "Samsung",
+   "category": "จอภาพ",
+   "list_price": 7090,
+   "JIB": 6800,
+   "Banana IT": 7280,
+   "IT City": 7140,
+   "Advice": 6680,
+   "Jaymart": 7330
+  },
+  {
+   "sku_id": "S062",
+   "sku_name": "Lenovo DT-02",
+   "brand": "Lenovo",
+   "category": "เดสก์ท็อป",
+   "list_price": 10190,
+   "JIB": 9970,
+   "Banana IT": 10370,
+   "IT City": 9890,
+   "Advice": 9910,
+   "Jaymart": 10340
+  },
+  {
+   "sku_id": "S040",
+   "sku_name": "Acer NB-09",
+   "brand": "Acer",
+   "category": "โน้ตบุ๊ก",
+   "list_price": 19790,
+   "JIB": 19430,
+   "Banana IT": 20020,
+   "IT City": 19800,
+   "Advice": 19170,
+   "Jaymart": 20060
+  },
+  {
+   "sku_id": "S085",
+   "sku_name": "HP MN-01",
+   "brand": "HP",
+   "category": "จอภาพ",
+   "list_price": 3390,
+   "JIB": 3310,
+   "Banana IT": 3490,
+   "IT City": 3410,
+   "Advice": 3310,
+   "Jaymart": 3400
+  },
+  {
+   "sku_id": "S024",
+   "sku_name": "ASUS PC-05",
+   "brand": "ASUS",
+   "category": "การ์ดจอและชิ้นส่วน",
+   "list_price": 8990,
+   "JIB": 8770,
+   "Banana IT": 9210,
+   "IT City": 8830,
+   "Advice": 8470,
+   "Jaymart": 9260
+  },
+  {
+   "sku_id": "S132",
+   "sku_name": "Samsung MN-01",
+   "brand": "Samsung",
+   "category": "จอภาพ",
+   "list_price": 7790,
+   "JIB": 7580,
+   "Banana IT": 8010,
+   "IT City": 7640,
+   "Advice": 7360,
+   "Jaymart": 7970
+  },
+  {
+   "sku_id": "S029",
+   "sku_name": "ASUS MN-04",
+   "brand": "ASUS",
+   "category": "จอภาพ",
+   "list_price": 4390,
+   "JIB": 4320,
+   "Banana IT": 4460,
+   "IT City": 4280,
+   "Advice": 4190,
+   "Jaymart": 4410
+  },
+  {
+   "sku_id": "S025",
+   "sku_name": "ASUS PC-06",
+   "brand": "ASUS",
+   "category": "การ์ดจอและชิ้นส่วน",
+   "list_price": 10690,
+   "JIB": 10330,
+   "Banana IT": 10920,
+   "IT City": 10560,
+   "Advice": 10280,
+   "Jaymart": 10780
+  },
+  {
+   "sku_id": "S004",
+   "sku_name": "Apple NB-04",
+   "brand": "Apple",
+   "category": "โน้ตบุ๊ก",
+   "list_price": 51890,
+   "JIB": 50370,
+   "Banana IT": 53440,
+   "IT City": 51160,
+   "Advice": 49430,
+   "Jaymart": 53330
+  },
+  {
+   "sku_id": "S008",
+   "sku_name": "Apple AC-02",
+   "brand": "Apple",
+   "category": "อุปกรณ์เสริม",
+   "list_price": 3790,
+   "JIB": 3730,
+   "Banana IT": 3760,
+   "IT City": 3770,
+   "Advice": 3650,
+   "Jaymart": 3880
+  },
+  {
+   "sku_id": "S155",
+   "sku_name": "Kingston ME-02",
+   "brand": "Kingston",
+   "category": "หน่วยความจำและ SSD",
+   "list_price": 1190,
+   "JIB": 1150,
+   "Banana IT": 1210,
+   "IT City": 1190,
+   "Advice": 1130,
+   "Jaymart": 1200
+  },
+  {
+   "sku_id": "S033",
+   "sku_name": "Acer NB-02",
+   "brand": "Acer",
+   "category": "โน้ตบุ๊ก",
+   "list_price": 10590,
+   "JIB": 10130,
+   "Banana IT": 10720,
+   "IT City": 10380,
+   "Advice": 10160,
+   "Jaymart": 10810
+  },
+  {
+   "sku_id": "S137",
+   "sku_name": "Samsung ME-01",
+   "brand": "Samsung",
+   "category": "หน่วยความจำและ SSD",
+   "list_price": 2190,
+   "JIB": 2120,
+   "Banana IT": 2220,
+   "IT City": 2170,
+   "Advice": 2100,
+   "Jaymart": 2260
+  },
+  {
+   "sku_id": "S078",
+   "sku_name": "HP DT-01",
+   "brand": "HP",
+   "category": "เดสก์ท็อป",
+   "list_price": 23990,
+   "JIB": 23150,
+   "Banana IT": 23770,
+   "IT City": 24140,
+   "Advice": 22900,
+   "Jaymart": 24370
+  },
+  {
+   "sku_id": "S080",
+   "sku_name": "HP DT-03",
+   "brand": "HP",
+   "category": "เดสก์ท็อป",
+   "list_price": 33290,
+   "JIB": 31800,
+   "Banana IT": 33730,
+   "IT City": 33370,
+   "Advice": 31420,
+   "Jaymart": 34040
+  },
+  {
+   "sku_id": "S056",
+   "sku_name": "Lenovo NB-07",
+   "brand": "Lenovo",
+   "category": "โน้ตบุ๊ก",
+   "list_price": 25290,
+   "JIB": 24080,
+   "Banana IT": 25460,
+   "IT City": 24690,
+   "Advice": 24500,
+   "Jaymart": 26240
+  },
+  {
+   "sku_id": "S017",
+   "sku_name": "ASUS NB-08",
+   "brand": "ASUS",
+   "category": "โน้ตบุ๊ก",
+   "list_price": 15890,
+   "JIB": 15430,
+   "Banana IT": 15960,
+   "IT City": 15880,
+   "Advice": 15440,
+   "Jaymart": 15930
+  },
+  {
+   "sku_id": "S127",
+   "sku_name": "Gigabyte PC-07",
+   "brand": "Gigabyte",
+   "category": "การ์ดจอและชิ้นส่วน",
+   "list_price": 9090,
+   "JIB": 8810,
+   "Banana IT": 9270,
+   "IT City": 9150,
+   "Advice": 8610,
+   "Jaymart": 9410
+  },
+  {
+   "sku_id": "S070",
+   "sku_name": "HP NB-02",
+   "brand": "HP",
+   "category": "โน้ตบุ๊ก",
+   "list_price": 13790,
+   "JIB": 13230,
+   "Banana IT": 13990,
+   "IT City": 13840,
+   "Advice": 13410,
+   "Jaymart": 13960
+  },
+  {
+   "sku_id": "S037",
+   "sku_name": "Acer NB-06",
+   "brand": "Acer",
+   "category": "โน้ตบุ๊ก",
+   "list_price": 21690,
+   "JIB": 21220,
+   "Banana IT": 21790,
+   "IT City": 21240,
+   "Advice": 21200,
+   "Jaymart": 21720
+  },
+  {
+   "sku_id": "S159",
+   "sku_name": "Kingston ME-06",
+   "brand": "Kingston",
+   "category": "หน่วยความจำและ SSD",
+   "list_price": 1490,
+   "JIB": 1470,
+   "Banana IT": 1480,
+   "IT City": 1490,
+   "Advice": 1420,
+   "Jaymart": 1510
+  },
+  {
+   "sku_id": "S075",
+   "sku_name": "HP NB-07",
+   "brand": "HP",
+   "category": "โน้ตบุ๊ก",
+   "list_price": 22490,
+   "JIB": 21380,
+   "Banana IT": 22780,
+   "IT City": 22490,
+   "Advice": 21870,
+   "Jaymart": 22680
+  },
+  {
+   "sku_id": "S152",
+   "sku_name": "Logitech AC-11",
+   "brand": "Logitech",
+   "category": "อุปกรณ์เสริม",
+   "list_price": 1190,
+   "JIB": 1140,
+   "Banana IT": 1180,
+   "IT City": 1160,
+   "Advice": 1150,
+   "Jaymart": 1200
+  },
+  {
+   "sku_id": "S126",
+   "sku_name": "Gigabyte PC-06",
+   "brand": "Gigabyte",
+   "category": "การ์ดจอและชิ้นส่วน",
+   "list_price": 6790,
+   "JIB": 6490,
+   "Banana IT": 6750,
+   "IT City": 6610,
+   "Advice": 6430,
+   "Jaymart": 6970
+  },
+  {
+   "sku_id": "S112",
+   "sku_name": "MSI PC-03",
+   "brand": "MSI",
+   "category": "การ์ดจอและชิ้นส่วน",
+   "list_price": 6990,
+   "JIB": 6810,
+   "Banana IT": 7080,
+   "IT City": 6870,
+   "Advice": 6780,
+   "Jaymart": 7060
+  },
+  {
+   "sku_id": "S088",
+   "sku_name": "Dell NB-01",
+   "brand": "Dell",
+   "category": "โน้ตบุ๊ก",
+   "list_price": 13090,
+   "JIB": 12800,
+   "Banana IT": 13290,
+   "IT City": 13080,
+   "Advice": 12610,
+   "Jaymart": 13170
+  },
+  {
+   "sku_id": "S028",
+   "sku_name": "ASUS MN-03",
+   "brand": "ASUS",
+   "category": "จอภาพ",
+   "list_price": 7490,
+   "JIB": 7320,
+   "Banana IT": 7560,
+   "IT City": 7270,
+   "Advice": 7190,
+   "Jaymart": 7560
+  },
+  {
+   "sku_id": "S030",
+   "sku_name": "ASUS AC-01",
+   "brand": "ASUS",
+   "category": "อุปกรณ์เสริม",
+   "list_price": 1490,
+   "JIB": 1430,
+   "Banana IT": 1500,
+   "IT City": 1500,
+   "Advice": 1410,
+   "Jaymart": 1510
+  },
+  {
+   "sku_id": "S064",
+   "sku_name": "Lenovo MN-01",
+   "brand": "Lenovo",
+   "category": "จอภาพ",
+   "list_price": 7190,
+   "JIB": 7050,
+   "Banana IT": 7250,
+   "IT City": 7250,
+   "Advice": 7000,
+   "Jaymart": 7410
+  },
+  {
+   "sku_id": "S069",
+   "sku_name": "HP NB-01",
+   "brand": "HP",
+   "category": "โน้ตบุ๊ก",
+   "list_price": 14790,
+   "JIB": 14360,
+   "Banana IT": 14980,
+   "IT City": 14730,
+   "Advice": 14410,
+   "Jaymart": 14790
+  }
+ ],
+ "price_sim_note": "จำลอง: ราคา = ราคาตั้ง x ดัชนีราคาสมมติของร้าน (JIB .97 Banana 1.01 IT City .99 Advice .96 Jaymart 1.02) ±2%"
+}
