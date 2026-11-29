@@ -81,16 +81,16 @@ with t[1], ui.safe_section("เทียบการตลาด"):
     c1, c2, c3 = st.columns(3)
     with c1:
         ui.card_title("จำนวนสาขา/จุดขาย", "real")
-        ch.show(ch.hbar([f"{SH[c]} {c}" for c in CHAINS], [x["branches"] for x in co_list], " แห่ง", colors=COLS, fmt="{:,.0f}"))
+        ch.show(ch.hbar([f"{SH[c]} {c}" for c in CHAINS], [x["branches"] for x in co_list], " แห่ง", colors=COLS, fmt="{:,.0f}"), key="rv_mkt_branches")
     with c2:
         ui.card_title("รายได้เฉลี่ยต่อสาขา (ล้านบาท)", "real")
-        ch.show(ch.bar(CHAINS, {"ล้านบาท/สาขา": [round(x["revenue_mb"] / x["branches"], 1) for x in co_list]}, y="ล้านบาท", h=300, colors=COLS, fmt=",.0f"))
+        ch.show(ch.bar(CHAINS, {"ล้านบาท/สาขา": [round(x["revenue_mb"] / x["branches"], 1) for x in co_list]}, y="ล้านบาท", h=300, colors=COLS, fmt=",.0f"), key="rv_mkt_rev_per_branch")
     mk, mask = RVL.marketing(RV)
     names = [n for n in mk if n != "ด้าน"]
     with c3:
         ui.card_title("ข้อมูลการตลาดที่ยืนยันได้ (จาก 6 ด้าน)", "calc")
         ok = [sum(1 for m in mask[n] if not m) for n in names]
-        ch.show(ch.hbar([f"{SH[rv_ui.short(n)]} {rv_ui.short(n)}" for n in names], ok, " ด้าน", colors=[CHAIN_COLORS[rv_ui.short(n)] for n in names], fmt="{:g}"))
+        ch.show(ch.hbar([f"{SH[rv_ui.short(n)]} {rv_ui.short(n)}" for n in names], ok, " ด้าน", colors=[CHAIN_COLORS[rv_ui.short(n)] for n in names], fmt="{:g}"), key="rv_mkt_verified")
     ui.card_title("เทียบการตลาด 4P + บริการ", "real")
     pick = st.multiselect("เลือกร้านที่จะเทียบ", names, default=names, key="rv_pick", format_func=rv_ui.short)
     if pick:
